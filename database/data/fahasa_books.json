@@ -1,0 +1,3002 @@
+[
+    {
+        "name": "Cho Tôi Xin Một Vé Đi Tuổi Thơ",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 25,
+        "description": "Tác phẩm đoạt giải thưởng Văn học ASEAN của nhà văn Nguyễn Nhật Ánh, đưa người đọc trở về thế giới tuổi thơ hồn nhiên, trong trẻo với những trò nghịch ngợm đáng yêu của bốn đứa trẻ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/c/h/cho-toi-mot-ve-di-tuoi-tho.jpg"
+    },
+    {
+        "name": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 92000,
+        "rental_price_per_day": 2800,
+        "stock": 30,
+        "description": "Bức tranh đồng quê miền Trung êm đềm với những tâm tư tuổi mới lớn, tình anh em thâm sâu và rung động đầu đời khó quên giữa Thiều, Tường và Mận.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974158448.jpg"
+    },
+    {
+        "name": "Cô Gái Đến Từ Hôm Qua",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 78000,
+        "rental_price_per_day": 2300,
+        "stock": 18,
+        "description": "Câu chuyện tình học trò dí dỏm đan xen giữa hiện tại và quá khứ của cậu học trò Anh Thư và cô bạn tiểu thư Việt An thông minh, lém lỉnh.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974178583.jpg"
+    },
+    {
+        "name": "Kính Vạn Hoa (Tập 1)",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 22,
+        "description": "Mở đầu bộ truyện thiếu nhi đình đám với bộ ba Quý ròm tinh tướng, Tiểu Long giỏi võ nhưng khù khờ và nhỏ Hạnh thông thái 'bồ các thứ'.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935036685926.jpg"
+    },
+    {
+        "name": "Còn Chút Gì Để Nhớ",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 72000,
+        "rental_price_per_day": 2200,
+        "stock": 15,
+        "description": "Khắc họa sâu sắc những bỡ ngỡ của thời sinh viên mới bước chân vào giảng đường Sài Gòn cùng mối tình đầu ngây thơ chan chứa nỗi niềm hoài niệm.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974187639.jpg"
+    },
+    {
+        "name": "Ngồi Khóc Trên Cây",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 99000,
+        "rental_price_per_day": 3000,
+        "stock": 20,
+        "description": "Khúc tình ca trong trẻo nhưng thăng trầm về tình cảm giữa chàng sinh viên Đông và cô bé Thùa yêu động vật hoang dã ở ngôi làng nhỏ bên bờ suối.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/n/g/ngoi-khoc-tren-cay.jpg"
+    },
+    {
+        "name": "Ngày Xưa Có Một Chuyện Tình",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 24,
+        "description": "Tác phẩm chạm đến ranh giới trưởng thành và tình yêu đôi lứa qua góc nhìn đa chiều của ba người bạn thân thiết Vinh, Phúc và Miền.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/n/x/nxbtre_full_26412025_084116.jpg"
+    },
+    {
+        "name": "Cảm Ơn Người Lớn",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 19,
+        "description": "Phần tiếp nối đầy cảm xúc của 'Cho Tôi Xin Một Vé Đi Tuổi Thơ', nơi những đứa trẻ ngày xưa đã lớn và nhìn lại bài học cuộc đời với nụ cười bao dung.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935235236295.jpg"
+    },
+    {
+        "name": "Con Chó Nhỏ Mang Giỏ Hoa Hồng",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 90000,
+        "rental_price_per_day": 2700,
+        "stock": 20,
+        "description": "Nhật ký ngộ nghĩnh, ấm áp về năm chú chó Suku, Haili, Yoko, Batê và Pig sống chung một mái nhà, mang lại vô vàn tiếng cười và sự ấm lòng.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_29717.jpg"
+    },
+    {
+        "name": "Làm Bạn Với Bầu Trời",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 25,
+        "description": "Câu chuyện cảm động về cậu bé Tèo luôn giữ một trái tim thuần khiết và tình yêu cuộc sống mãnh liệt dù phải nằm một chỗ ngắm nhìn bầu trời xanh thẳm.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/u/n/untitled-1_71_1.jpg"
+    },
+    {
+        "name": "Bảy Bước Tới Mùa Hè",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 88000,
+        "rental_price_per_day": 2600,
+        "stock": 17,
+        "description": "Mùa hè đầy kỷ niệm tuổi thơ với những trò quậy phá nông thôn và những bức thư tình giấu trong ngăn bàn của cậu học trò nhút nhát.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_226308.jpg"
+    },
+    {
+        "name": "Ra Bờ Suối Ngắm Hoa Kèn Hồng",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 22,
+        "description": "Thế giới đồng thoại sinh động của các loài vật xung quanh bờ suối tĩnh lặng, mở ra thông điệp chữa lành và trân trọng từng phút giây bình yên.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974179375.jpg"
+    },
+    {
+        "name": "Đi Qua Hoa Cúc",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 15,
+        "description": "Mối tình đầu đơn phương thầm kín và cay đắng của tuổi mới lớn trước vẻ đẹp dịu dàng của chị Ngà cùng khu vườn cúc vàng rực rỡ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974122760.jpg"
+    },
+    {
+        "name": "Trước Vòng Chung Kết",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 60000,
+        "rental_price_per_day": 1800,
+        "stock": 14,
+        "description": "Không khí bóng đá học đường sôi nổi, tràn đầy tinh thần đồng đội và những tình bạn chân thành trước giờ bóng lăn của các cậu bé xóm nhỏ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974178736.jpg"
+    },
+    {
+        "name": "Chúc Một Ngày Tốt Lành",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 20,
+        "description": "Một ngôi làng thôn quê bỗng nhiên rộn ràng khi hai con heo con và đàn gia súc biết giao tiếp bằng một thứ ngôn ngữ vui nhộn đầy bất ngờ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/n/x/nxbtre_full_25312019_0331345_1_2.jpg"
+    },
+    {
+        "name": "Bong Bóng Lên Trời",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 16,
+        "description": "Nghị lực của cậu học trò nghèo Thường phải đi bán kẹo kéo để phụ giúp gia đình và tình bạn cảm động với cô bé bán bong bóng Tài.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974178545.jpg"
+    },
+    {
+        "name": "Thằng Quỷ Nhỏ",
+        "author": "Nguyễn Nhật Ánh",
+        "category": "Văn học",
+        "price": 68000,
+        "rental_price_per_day": 2000,
+        "stock": 15,
+        "description": "Những pha nghịch ngợm dở khóc dở cười cùng tấm lòng trượng nghĩa của cậu bé Quỳnh 'quỷ nhỏ' với đôi tai vểnh và tính cách bộc trực.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/h/thang-quy-nho.gif"
+    },
+    {
+        "name": "Số Đỏ",
+        "author": "Vũ Trọng Phụng",
+        "category": "Văn học",
+        "price": 68000,
+        "rental_price_per_day": 2000,
+        "stock": 30,
+        "description": "Kiệt tác trào phúng đỉnh cao của văn học Việt Nam hiện đại, vạch trần bộ mặt kệch cỡm, lố lăng của xã hội tư sản thành thị qua bước đường thăng tiến của Xuân Tóc Đỏ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/s/o/so-do.jpg"
+    },
+    {
+        "name": "Giông Tố",
+        "author": "Vũ Trọng Phụng",
+        "category": "Văn học",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 20,
+        "description": "Tiểu thuyết hiện thực phê phán đồ sộ vạch trần tội ác và sự tha hóa của tầng lớp quan lại địa chủ, khởi đầu từ vụ án cưỡng bức tai tiếng của Nghị Hách.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_22550.jpg"
+    },
+    {
+        "name": "Làm Đĩ",
+        "author": "Vũ Trọng Phụng",
+        "category": "Văn học",
+        "price": 62000,
+        "rental_price_per_day": 1900,
+        "stock": 15,
+        "description": "Cuốn sách xã hội học dưới dạng tiểu thuyết cảnh tỉnh về giáo dục giới tính và sự giả dối của nền luân lý hủ bại đẩy người phụ nữ vào bi kịch đường cùng.",
+        "image_url": "https://salt.tikicdn.com/cache/750x750/ts/product/e9/49/7e/d97e9dd8e0f80067b578cc8122b04022.jpg"
+    },
+    {
+        "name": "Vang Bóng Một Thời",
+        "author": "Nguyễn Tuân",
+        "category": "Văn học",
+        "price": 70000,
+        "rental_price_per_day": 2100,
+        "stock": 18,
+        "description": "Tập truyện ngắn tài hoa bậc nhất lưu giữ phong vị tao nhã, khí phách và nét đẹp văn hóa truyền thống của những nho sĩ cuối mùa như Huấn Cao.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_119104.jpg"
+    },
+    {
+        "name": "Chí Phèo",
+        "author": "Nam Cao",
+        "category": "Văn học",
+        "price": 55000,
+        "rental_price_per_day": 1700,
+        "stock": 35,
+        "description": "Tác phẩm bất hủ về bi kịch tha hóa và khát vọng hoàn lương đau đớn đến nghẹn ngào của người nông dân cùng quẫn trước Cách mạng Tháng Tám.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_38842.jpg"
+    },
+    {
+        "name": "Sống Mòn",
+        "author": "Nam Cao",
+        "category": "Văn học",
+        "price": 75000,
+        "rental_price_per_day": 2300,
+        "stock": 20,
+        "description": "Bức tranh chân thực về nỗi dằn vặt, bế tắc của người trí thức nghèo trước áp lực cơm áo gạo tiền làm thui chột những hoài bão thanh cao.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_183671.jpg"
+    },
+    {
+        "name": "Đôi Lứa Xứng Đôi",
+        "author": "Nam Cao",
+        "category": "Văn học",
+        "price": 58000,
+        "rental_price_per_day": 1700,
+        "stock": 15,
+        "description": "Tuyển tập truyện ngắn hiện thực sâu sắc bậc nhất của Nam Cao bao gồm Dì Hảo, Lão Hạc, Giăng sáng và Đời thừa.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935236428507.jpg"
+    },
+    {
+        "name": "Tắt Đèn",
+        "author": "Ngô Tất Tố",
+        "category": "Văn học",
+        "price": 52000,
+        "rental_price_per_day": 1600,
+        "stock": 28,
+        "description": "Bản cáo trạng đanh thép tố cáo sưu cao thuế nặng thời thực dân và ngợi ca phẩm chất kiên cường, bất khuất của chị Dậu.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/2/_/2_19_112.jpg"
+    },
+    {
+        "name": "Bỉ Vỏ",
+        "author": "Nguyên Hồng",
+        "category": "Văn học",
+        "price": 68000,
+        "rental_price_per_day": 2000,
+        "stock": 20,
+        "description": "Thế giới giang hồ trộm cắp bến tàu Hải Phòng những năm 1930 và cuộc đời chìm nổi nhiều nước mắt của cô Tám Bính.",
+        "image_url": "https://salt.tikicdn.com/cache/750x750/ts/product/69/9a/af/1549e905f7b5531fcb8a02e4729bb17d.jpg"
+    },
+    {
+        "name": "Những Ngày Thơ Ấu",
+        "author": "Nguyên Hồng",
+        "category": "Văn học",
+        "price": 48000,
+        "rental_price_per_day": 1400,
+        "stock": 22,
+        "description": "Hồi ký tuổi thơ thấm đẫm cay đắng, thiếu thốn tình thương gia đình nhưng ngời sáng tình mẫu tử bao la bất chấp thành kiến hẹp hòi.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_220004.jpg"
+    },
+    {
+        "name": "Nỗi Buồn Chiến Tranh",
+        "author": "Bảo Ninh",
+        "category": "Văn học",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 25,
+        "description": "Tiểu thuyết chiến tranh kinh điển của Việt Nam được dịch ra nhiều thứ tiếng thế giới, nhìn nhận chiến tranh qua chiều sâu tâm thức và nỗi đau thân phận con người.",
+        "image_url": "https://covers.openlibrary.org/b/id/824217-L.jpg"
+    },
+    {
+        "name": "Tướng Về Hưu",
+        "author": "Nguyễn Huy Thiệp",
+        "category": "Văn học",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 18,
+        "description": "Hiện tượng văn học đổi mới phơi bày những xáo trộn cay đắng của chuẩn mực gia đình và đạo đức xã hội thời kỳ mở cửa.",
+        "image_url": "https://covers.openlibrary.org/b/id/3996959-L.jpg"
+    },
+    {
+        "name": "Cánh Đồng Bất Tận",
+        "author": "Nguyễn Ngọc Tư",
+        "category": "Văn học",
+        "price": 86000,
+        "rental_price_per_day": 2600,
+        "stock": 30,
+        "description": "Tập truyện làm thổn thức hàng triệu độc giả với không gian sông nước miền Tây mênh mông, số phận trôi dạt của cha con ông Út Võ và sự tha thứ cao đẹp.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974099192.jpg"
+    },
+    {
+        "name": "Gió Lẻ Và 9 Câu Chuyện Khác",
+        "author": "Nguyễn Ngọc Tư",
+        "category": "Văn học",
+        "price": 75000,
+        "rental_price_per_day": 2300,
+        "stock": 17,
+        "description": "Mười truyện ngắn đặc sắc về những mảnh đời cô đơn, thầm lặng giữa cuộc mưu sinh trôi nổi vùng châu thổ Cửu Long.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974109921.jpg"
+    },
+    {
+        "name": "Khói Trời Lộng Lẫy",
+        "author": "Nguyễn Ngọc Tư",
+        "category": "Văn học",
+        "price": 82000,
+        "rental_price_per_day": 2500,
+        "stock": 16,
+        "description": "Hành trình tìm kiếm bản nguyên và sự gắn kết con người với tự nhiên nơi rừng sâu hẻo lánh mang sắc màu triết lý trầm buồn.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/k/h/khoi-troi-long-lay-tb-2022.jpg"
+    },
+    {
+        "name": "Sông",
+        "author": "Nguyễn Ngọc Tư",
+        "category": "Văn học",
+        "price": 90000,
+        "rental_price_per_day": 2700,
+        "stock": 15,
+        "description": "Tiểu thuyết đầu tay của nữ nhà văn miền Tây, xuôi theo dòng sông Di huyền bí cùng những phận người khao khát đi tìm chính mình.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974115021.jpg"
+    },
+    {
+        "name": "Gió Đầu Mùa",
+        "author": "Thạch Lam",
+        "category": "Văn học",
+        "price": 50000,
+        "rental_price_per_day": 1500,
+        "stock": 25,
+        "description": "Văn phong Thạch Lam dịu nhẹ như tơ trời, thấm đượm lòng nhân ái và sự đồng cảm sâu xa với những mảnh đời lam lũ trong ngõ hẻm phố huyện.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/g/i/gio-dau-mua.jpg"
+    },
+    {
+        "name": "Hà Nội Băm Sáu Phố Phường",
+        "author": "Thạch Lam",
+        "category": "Văn học",
+        "price": 45000,
+        "rental_price_per_day": 1400,
+        "stock": 22,
+        "description": "Tuyệt tác tùy bút ẩm thực và nếp sống Thăng Long cổ kính, nơi từng món quà vặt bình dị được nâng niu thành tinh hoa nghệ thuật.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/h/a/ha-noi-bam-sau-pho-phuong.jpg"
+    },
+    {
+        "name": "Dấu Chân Người Lính",
+        "author": "Chu Lai",
+        "category": "Văn học",
+        "price": 120000,
+        "rental_price_per_day": 3600,
+        "stock": 18,
+        "description": "Bản anh hùng ca khốc liệt và chân thực về cuộc chiến đấu kiên cường của những người lính Quân Giải phóng trên chiến trường Khe Sanh.",
+        "image_url": "https://salt.tikicdn.com/cache/750x750/ts/product/06/45/b3/260d4b6f5c497c969c6b13aba96bef9d.jpg"
+    },
+    {
+        "name": "Ăn Mày Dĩ Vãng",
+        "author": "Chu Lai",
+        "category": "Văn học",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 15,
+        "description": "Hành trình trở về chiến trường xưa kiếm tìm người yêu mất tích của người cựu chiến binh Hai Hùng đan cài trăn trở nhân thế thời hòa bình.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_7239.jpg"
+    },
+    {
+        "name": "Thời Xa Vắng",
+        "author": "Lê Lựu",
+        "category": "Văn học",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 18,
+        "description": "Nhân vật Giang Minh Sài điển hình cho bi kịch một thời: sống theo ý người khác, hi sinh hạnh phúc cá nhân để rồi trắng tay trong cay đắng.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935236437998.jpg"
+    },
+    {
+        "name": "Mảnh Đất Lắm Người Nhiều Ma",
+        "author": "Nguyễn Khắc Trường",
+        "category": "Văn học",
+        "price": 105000,
+        "rental_price_per_day": 3200,
+        "stock": 16,
+        "description": "Bức tranh khốc liệt về xung đột dòng tộc và tư duy làng quê bảo thủ ở nông thôn đồng bằng Bắc Bộ bước vào thời kỳ chuyển mình.",
+        "image_url": "https://salt.tikicdn.com/cache/750x750/ts/product/1d/27/9b/2a11de98a78447043f9b5660b2522ac5.jpg"
+    },
+    {
+        "name": "Bến Không Chồng",
+        "author": "Dương Hướng",
+        "category": "Văn học",
+        "price": 98000,
+        "rental_price_per_day": 2900,
+        "stock": 20,
+        "description": "Khắc họa nỗi cô đơn mòn mỏi và lòng thủy chung son sắt của những người phụ nữ làng Đông có người thân ra trận thời bom đạn.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/b/e/ben-khong-chong.jpg"
+    },
+    {
+        "name": "Rừng Na Uy",
+        "author": "Haruki Murakami",
+        "category": "Tiểu thuyết",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 25,
+        "description": "Tiểu thuyết gắn liền với thế hệ trẻ toàn cầu, khắc họa nỗi cô đơn hoang hoải, tình yêu và cái chết qua ký ức của chàng thanh niên Toru Watanabe về Naoko và Midori.",
+        "image_url": "https://covers.openlibrary.org/b/id/2237620-L.jpg"
+    },
+    {
+        "name": "Kafka Bên Bờ Biển",
+        "author": "Haruki Murakami",
+        "category": "Tiểu thuyết",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 20,
+        "description": "Hành trình trốn chạy lời nguyền Oedipus kỳ bí của cậu bé mười lăm tuổi Kafka Tamura đan cài với câu chuyện ông lão Nakata biết nói chuyện với loài mèo.",
+        "image_url": "https://covers.openlibrary.org/b/id/4982600-L.jpg"
+    },
+    {
+        "name": "Biên Niên Ký Chim Vặn Dây Cót",
+        "author": "Haruki Murakami",
+        "category": "Tiểu thuyết",
+        "price": 195000,
+        "rental_price_per_day": 5900,
+        "stock": 18,
+        "description": "Tác phẩm kỳ ảo đồ sộ đào sâu vào tiềm thức nhân loại, khởi đầu từ việc đi tìm một chú mèo mất tích đến cuộc đối đầu với cái ác vô hình.",
+        "image_url": "https://covers.openlibrary.org/b/id/630454-L.jpg"
+    },
+    {
+        "name": "1Q84 (Tập 1)",
+        "author": "Haruki Murakami",
+        "category": "Tiểu thuyết",
+        "price": 140000,
+        "rental_price_per_day": 4200,
+        "stock": 22,
+        "description": "Năm 1984 ở Tokyo với hai vầng trăng lơ lửng trên trời đêm, nơi nữ sát thủ Aomame và chàng nhà văn Tengo bước vào một thế giới song song ma mị.",
+        "image_url": "https://covers.openlibrary.org/b/id/10184288-L.jpg"
+    },
+    {
+        "name": "1Q84 (Tập 2)",
+        "author": "Haruki Murakami",
+        "category": "Tiểu thuyết",
+        "price": 150000,
+        "rental_price_per_day": 4500,
+        "stock": 20,
+        "description": "Mối đe dọa từ giáo phái Sakigake ngày càng lộ diện khi hai nhân vật chính dần nhận ra họ đang tiến gần lại nhau trong định mệnh khắc nghiệt.",
+        "image_url": "https://covers.openlibrary.org/b/id/8464318-L.jpg"
+    },
+    {
+        "name": "1Q84 (Tập 3)",
+        "author": "Haruki Murakami",
+        "category": "Tiểu thuyết",
+        "price": 155000,
+        "rental_price_per_day": 4700,
+        "stock": 20,
+        "description": "Khép lại bản trường ca tráng lệ về tình yêu định mệnh xuyên không gian, vượt qua mọi rào cản của cái ác để tìm lại ánh sáng thế giới thực.",
+        "image_url": "https://covers.openlibrary.org/b/id/7770124-L.jpg"
+    },
+    {
+        "name": "Phía Nam Biên Giới, Phía Tây Mặt Trời",
+        "author": "Haruki Murakami",
+        "category": "Tiểu thuyết",
+        "price": 98000,
+        "rental_price_per_day": 2900,
+        "stock": 16,
+        "description": "Khúc tình ca da diết về sự nuối tiếc tuổi trẻ khi người đàn ông thành đạt Hajime bất chợt gặp lại cô bạn thân thuở ấu thơ Shimamoto.",
+        "image_url": "https://covers.openlibrary.org/b/id/2272110-L.jpg"
+    },
+    {
+        "name": "Những Người Khốn Khổ (Trọn bộ)",
+        "author": "Victor Hugo",
+        "category": "Tiểu thuyết",
+        "price": 260000,
+        "rental_price_per_day": 7800,
+        "stock": 15,
+        "description": "Tuyệt phẩm vĩ đại của văn học Pháp ngợi ca lòng bác ái, tình thương con người qua cuộc đời hoàn lương gian truân của Jean Valjean và tình mẫu tử của Fantine.",
+        "image_url": "https://covers.openlibrary.org/b/id/12721865-L.jpg"
+    },
+    {
+        "name": "Nhà Thờ Đức Bà Paris",
+        "author": "Victor Hugo",
+        "category": "Tiểu thuyết",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 18,
+        "description": "Tấn bi kịch tình yêu lay động tâm can xoay quanh nàng Esmeralda xinh đẹp và chàng gù kéo chuông Quasimodo với tâm hồn cao thượng.",
+        "image_url": "https://covers.openlibrary.org/b/id/2626880-L.jpg"
+    },
+    {
+        "name": "Trăm Năm Cô Đơn",
+        "author": "Gabriel García Márquez",
+        "category": "Tiểu thuyết",
+        "price": 160000,
+        "rental_price_per_day": 4800,
+        "stock": 22,
+        "description": "Đỉnh cao của chủ nghĩa hiện thực huyền ảo, kể về bảy thế hệ thăng trầm gắn liền với sự hưng vong của ngôi làng Macondo huyền thoại.",
+        "image_url": "https://covers.openlibrary.org/b/id/12627383-L.jpg"
+    },
+    {
+        "name": "Tình Yêu Thời Thổ Tả",
+        "author": "Gabriel García Márquez",
+        "category": "Tiểu thuyết",
+        "price": 148000,
+        "rental_price_per_day": 4400,
+        "stock": 19,
+        "description": "Thiên tình sử chung thủy phi thường kéo dài hơn nửa thế kỷ (51 năm 9 tháng 4 ngày) giữa Florentino Ariza và Fermina Daza.",
+        "image_url": "https://covers.openlibrary.org/b/id/10096404-L.jpg"
+    },
+    {
+        "name": "Bắt Trẻ Đồng Xanh",
+        "author": "J.D. Salinger",
+        "category": "Tiểu thuyết",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 25,
+        "description": "Tiếng nói nổi loạn chân thành, châm biếm sâu cay của chàng thiếu niên Holden Caulfield trước sự giả tạo và thói đạo đức giả của thế giới người lớn.",
+        "image_url": "https://covers.openlibrary.org/b/id/9273490-L.jpg"
+    },
+    {
+        "name": "Giết Con Chim Nhại",
+        "author": "Harper Lee",
+        "category": "Tiểu thuyết",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 26,
+        "description": "Bài học lương tri và lòng dũng cảm bảo vệ công lý của luật sư Atticus Finch trước nạn phân biệt chủng tộc tàn nhẫn tại miền Nam nước Mỹ.",
+        "image_url": "https://covers.openlibrary.org/b/id/14351077-L.jpg"
+    },
+    {
+        "name": "Chiến Tranh Và Hòa Bình (Trọn bộ 2 tập)",
+        "author": "Lev Tolstoy",
+        "category": "Tiểu thuyết",
+        "price": 320000,
+        "rental_price_per_day": 9600,
+        "stock": 12,
+        "description": "Pho sử thi vĩ đại mô tả toàn cảnh xã hội Nga trong cơn bão táp xâm lược của Napoleon, phân tích sâu sắc bản chất chiến tranh và lẽ sống con người.",
+        "image_url": "https://covers.openlibrary.org/b/id/12621906-L.jpg"
+    },
+    {
+        "name": "Anna Karenina (Trọn bộ 2 tập)",
+        "author": "Lev Tolstoy",
+        "category": "Tiểu thuyết",
+        "price": 280000,
+        "rental_price_per_day": 8400,
+        "stock": 14,
+        "description": "Bản cáo trạng bi kịch gia đình thượng lưu nước Nga, nơi tình yêu đam mê cháy bỏng của nàng Anna Karenina đối đầu với giáo điều hà khắc.",
+        "image_url": "https://covers.openlibrary.org/b/id/2560652-L.jpg"
+    },
+    {
+        "name": "Tội Ác Và Trừng Phạt",
+        "author": "Fyodor Dostoevsky",
+        "category": "Tiểu thuyết",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 20,
+        "description": "Cuộc chiến nội tâm dữ dội, nghẹt thở giữa tội ác và sự trừng phạt lương tâm của chàng sinh viên nghèo Raskolnikov sau khi giết mụ cầm đồ.",
+        "image_url": "https://covers.openlibrary.org/b/id/9411873-L.jpg"
+    },
+    {
+        "name": "Anh Em Nhà Karamazov",
+        "author": "Fyodor Dostoevsky",
+        "category": "Tiểu thuyết",
+        "price": 220000,
+        "rental_price_per_day": 6600,
+        "stock": 15,
+        "description": "Tác phẩm cuối cùng và uyên bác nhất của Dostoevsky, tranh luận sâu sắc về đức tin tôn giáo, tự do ý chí và đạo đức nhân loại qua vụ án mạng người cha.",
+        "image_url": "https://covers.openlibrary.org/b/id/8272336-L.jpg"
+    },
+    {
+        "name": "Ông Già Và Biển Cả",
+        "author": "Ernest Hemingway",
+        "category": "Tiểu thuyết",
+        "price": 55000,
+        "rental_price_per_day": 1700,
+        "stock": 30,
+        "description": "Tuyên ngôn bất diệt về ý chí kiên cường của con người: 'Con người có thể bị hủy diệt chứ không thể bị đánh bại' qua cuộc săn cá kiếm của lão Santiago.",
+        "image_url": "https://covers.openlibrary.org/b/id/463307-L.jpg"
+    },
+    {
+        "name": "Chuông Nguyện Hồn Ai",
+        "author": "Ernest Hemingway",
+        "category": "Tiểu thuyết",
+        "price": 140000,
+        "rental_price_per_day": 4200,
+        "stock": 16,
+        "description": "Bản anh hùng ca về nghĩa vụ và tình yêu của Robert Jordan trong cuộc nội chiến Tây Ban Nha, nêu cao thông điệp không ai là một hòn đảo cô độc.",
+        "image_url": "https://covers.openlibrary.org/b/id/2560810-L.jpg"
+    },
+    {
+        "name": "Giã Từ Vũ Khí",
+        "author": "Ernest Hemingway",
+        "category": "Tiểu thuyết",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 18,
+        "description": "Mối tình nồng nàn nhưng ngắn ngủi giữa chàng trung úy cứu thương người Mỹ Frederic Henry và cô y tá Catherine Barkley giữa Thế chiến I.",
+        "image_url": "https://covers.openlibrary.org/b/id/7226599-L.jpg"
+    },
+    {
+        "name": "Tiếng Chim Hót Trong Bụi Mận Gai",
+        "author": "Colleen McCullough",
+        "category": "Tiểu thuyết",
+        "price": 185000,
+        "rental_price_per_day": 5600,
+        "stock": 20,
+        "description": "Chuyện tình trắc trở đầy hy sinh và đớn đau giữa cô gái Meggie Cleary và cha xứ Ralph de Bricassart trên vùng đất hoang sơ Australia.",
+        "image_url": "https://covers.openlibrary.org/b/id/8293225-L.jpg"
+    },
+    {
+        "name": "Cuốn Theo Chiều Gió (Trọn bộ 2 tập)",
+        "author": "Margaret Mitchell",
+        "category": "Tiểu thuyết",
+        "price": 250000,
+        "rental_price_per_day": 7500,
+        "stock": 22,
+        "description": "Bản tình ca bất hủ về người con gái miền Nam mạnh mẽ Scarlett O'Hara cùng chàng trai lãng tử Rhett Butler giữa khói lửa nội chiến Mỹ.",
+        "image_url": "https://covers.openlibrary.org/b/id/14817133-L.jpg"
+    },
+    {
+        "name": "Đồi Gió Hú",
+        "author": "Emily Brontë",
+        "category": "Tiểu thuyết",
+        "price": 105000,
+        "rental_price_per_day": 3200,
+        "stock": 18,
+        "description": "Mối tình cuồng loạn, hận thù dữ dội và ma quái giữa Heathcliff và Catherine Earnshaw giữa vùng đầm lầy hoang vu nước Anh.",
+        "image_url": "https://covers.openlibrary.org/b/id/12818862-L.jpg"
+    },
+    {
+        "name": "Kiêu Hãnh Và Định Kiến",
+        "author": "Jane Austen",
+        "category": "Tiểu thuyết",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 24,
+        "description": "Câu chuyện kinh điển về sự xung đột giữa sự kiêu hãnh của ngài Darcy và định kiến của nàng Elizabeth Bennet, mở đường cho tình yêu chân chính.",
+        "image_url": "https://covers.openlibrary.org/b/id/14348537-L.jpg"
+    },
+    {
+        "name": "Jane Eyre",
+        "author": "Charlotte Brontë",
+        "category": "Tiểu thuyết",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 17,
+        "description": "Hành trình vươn lên khẳng định phẩm giá, độc lập tự chủ và tình yêu chân thành của cô gia sư nghèo Jane Eyre tại dinh thự Thornfield Hall bí ẩn.",
+        "image_url": "https://covers.openlibrary.org/b/id/8235363-L.jpg"
+    },
+    {
+        "name": "Hai Số Phận",
+        "author": "Jeffrey Archer",
+        "category": "Tiểu thuyết",
+        "price": 170000,
+        "rental_price_per_day": 5100,
+        "stock": 25,
+        "description": "Cuộc đối đầu sinh tử kéo dài suốt nhiều thập kỷ giữa hai người đàn ông sinh cùng ngày cùng tháng: William Kane quý tộc và Abel Rosnovski kẻ di cư bần hàn.",
+        "image_url": "https://covers.openlibrary.org/b/id/11279169-L.jpg"
+    },
+    {
+        "name": "Gatsby Vĩ Đại",
+        "author": "F. Scott Fitzgerald",
+        "category": "Tiểu thuyết",
+        "price": 75000,
+        "rental_price_per_day": 2300,
+        "stock": 25,
+        "description": "Bi kịch tan vỡ của Giấc mơ Mỹ thời đại nhạc Jazz qua bữa tiệc xa hoa không ngớt và mối tình tuyệt vọng của Jay Gatsby dành cho Daisy Buchanan.",
+        "image_url": "https://covers.openlibrary.org/b/id/10590366-L.jpg"
+    },
+    {
+        "name": "Suối Nguồn",
+        "author": "Ayn Rand",
+        "category": "Tiểu thuyết",
+        "price": 245000,
+        "rental_price_per_day": 7400,
+        "stock": 20,
+        "description": "Bản tuyên ngôn triết học Chủ nghĩa Khách quan tôn vinh cái tôi sáng tạo cá nhân và sự chính trực tuyệt đối của kiến trúc sư Howard Roark.",
+        "image_url": "https://covers.openlibrary.org/b/id/6767765-L.jpg"
+    },
+    {
+        "name": "Hóa Thân",
+        "author": "Franz Kafka",
+        "category": "Tiểu thuyết",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 22,
+        "description": "Một sáng thức dậy, Gregor Samsa thấy mình biến thành một con bọ khổng lồ, mở ra bức tranh tàn nhẫn về sự ghẻ lạnh của chính gia đình người thân.",
+        "image_url": "https://covers.openlibrary.org/b/id/12820198-L.jpg"
+    },
+    {
+        "name": "Lâu Đài",
+        "author": "Franz Kafka",
+        "category": "Tiểu thuyết",
+        "price": 130000,
+        "rental_price_per_day": 3900,
+        "stock": 14,
+        "description": "Nỗ lực tuyệt vọng của viên thanh tra K. nhằm tiếp cận tòa lâu đài bí ẩn, phản ánh sự tha hóa và bế tắc cùng cực của cá nhân trước bộ máy quan liêu vô định.",
+        "image_url": "https://covers.openlibrary.org/b/id/12605605-L.jpg"
+    },
+    {
+        "name": "Vụ Án",
+        "author": "Franz Kafka",
+        "category": "Tiểu thuyết",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 16,
+        "description": "Nhân vật Josef K. bất ngờ bị bắt giữ và xét xử bởi một tòa án vô hình mà không bao giờ biết mình phạm phải tội gì cho đến ngày chịu hành quyết.",
+        "image_url": "https://covers.openlibrary.org/b/id/997423-L.jpg"
+    },
+    {
+        "name": "Không Gia Đình",
+        "author": "Hector Malot",
+        "category": "Tiểu thuyết",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 25,
+        "description": "Hành trình phiêu lưu đầy gian truân nhưng ấm áp nghĩa tình của cậu bé mồ côi Remi cùng gánh xiếc rong của cụ Vitalis và những chú chó thông minh.",
+        "image_url": "https://covers.openlibrary.org/b/id/5754078-L.jpg"
+    },
+    {
+        "name": "Trong Gia Đình",
+        "author": "Hector Malot",
+        "category": "Tiểu thuyết",
+        "price": 130000,
+        "rental_price_per_day": 3900,
+        "stock": 18,
+        "description": "Câu chuyện cảm động về lòng dũng cảm, sự thông minh và nghị lực phi thường của cô bé Perrine trên đường tìm về gia đình nội tộc.",
+        "image_url": "https://covers.openlibrary.org/b/id/5848787-L.jpg"
+    },
+    {
+        "name": "Hoa Trên Mộ Algernon",
+        "author": "Daniel Keyes",
+        "category": "Tiểu thuyết",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 20,
+        "description": "Nhật ký đầy nước mắt của chàng trai chậm phát triển Charlie Gordon được phẫu thuật nâng cao trí thông minh vượt bậc nhưng phải đối mặt với sự suy tàn không thể tránh khỏi.",
+        "image_url": "https://covers.openlibrary.org/b/id/12947700-L.jpg"
+    },
+    {
+        "name": "Người Đua Diều",
+        "author": "Khaled Hosseini",
+        "category": "Tiểu thuyết",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 24,
+        "description": "Bản trường ca xúc động đến xé lòng về tình bạn, tội lỗi và con đường chuộc lại lỗi lầm của Amir đối với Hassan trên nền đất nước Afghanistan tan hoang vì chiến tranh.",
+        "image_url": "https://covers.openlibrary.org/b/id/14846827-L.jpg"
+    },
+    {
+        "name": "Ngàn Mặt Trời Rực Rỡ",
+        "author": "Khaled Hosseini",
+        "category": "Tiểu thuyết",
+        "price": 140000,
+        "rental_price_per_day": 4200,
+        "stock": 22,
+        "description": "Tình chị em thiêng liêng và đức hy sinh vô bờ bến của hai người phụ nữ Mariam và Laila trước số phận khắc nghiệt dưới chế độ Taliban tàn bạo.",
+        "image_url": "https://covers.openlibrary.org/b/id/8579790-L.jpg"
+    },
+    {
+        "name": "Và Rồi Núi Vang Vọng",
+        "author": "Khaled Hosseini",
+        "category": "Tiểu thuyết",
+        "price": 150000,
+        "rental_price_per_day": 4500,
+        "stock": 19,
+        "description": "Bức tranh gia đình nhiều thế hệ bắt đầu từ quyết định chia cắt hai anh em Abdullah và Pari vì nghèo đói, vang vọng nỗi đau suốt nhiều thập kỷ.",
+        "image_url": "https://covers.openlibrary.org/b/id/7258558-L.jpg"
+    },
+    {
+        "name": "Xứ Tuyết",
+        "author": "Yasunari Kawabata",
+        "category": "Tiểu thuyết",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 16,
+        "description": "Tuyệt phẩm đoạt giải Nobel văn học của Kawabata khắc họa vẻ đẹp hư ảo, mong manh và u buồn giữa chàng công tử Shimamura và nàng geisha Komako nơi suối nước nóng.",
+        "image_url": "https://covers.openlibrary.org/b/id/421172-L.jpg"
+    },
+    {
+        "name": "Ngàn Cánh Hạc",
+        "author": "Yasunari Kawabata",
+        "category": "Tiểu thuyết",
+        "price": 80000,
+        "rental_price_per_day": 2400,
+        "stock": 15,
+        "description": "Nghệ thuật Trà đạo truyền thống Nhật Bản hòa quyện cùng những giằng xé tội lỗi và tình yêu đa đoan truyền qua hai thế hệ.",
+        "image_url": "https://covers.openlibrary.org/b/id/421233-L.jpg"
+    },
+    {
+        "name": "Tiếng Rền Của Núi",
+        "author": "Yasunari Kawabata",
+        "category": "Tiểu thuyết",
+        "price": 90000,
+        "rental_price_per_day": 2700,
+        "stock": 14,
+        "description": "Dự cảm tuổi già và cái chết cận kề qua tiếng rền bí ẩn từ ngọn núi cùng sự đồng cảm thanh tao của ông lão Shingo với cô con dâu hiếu thảo.",
+        "image_url": "https://covers.openlibrary.org/b/id/6284396-L.jpg"
+    },
+    {
+        "name": "Phía Sau Nghi Can X",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 30,
+        "description": "Cuộc đấu trí thiên tài nghẹt thở giữa một giáo sư vật lý và một thiên tài toán học si tình sẵn sàng tạo ra bài toán hóc búa nhất để bảo vệ người phụ nữ mình yêu.",
+        "image_url": "https://covers.openlibrary.org/b/id/6677764-L.jpg"
+    },
+    {
+        "name": "Điều Kỳ Diệu Của Tiệm Tạp Hóa Namiya",
+        "author": "Higashino Keigo",
+        "category": "Tiểu thuyết",
+        "price": 120000,
+        "rental_price_per_day": 3600,
+        "stock": 35,
+        "description": "Một tiệm tạp hóa cũ kỹ kỳ lạ nơi lá thư gửi từ quá khứ và hiện tại giao nhau qua khe cửa chớp, xoa dịu những tổn thương và hướng dẫn lối đi cho người lạc lối.",
+        "image_url": "https://covers.openlibrary.org/b/id/10847627-L.jpg"
+    },
+    {
+        "name": "Bạch Dạ Hành",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 25,
+        "description": "Hai đứa trẻ bước đi dưới bầu trời đêm tăm tối suốt 19 năm với thỏa thuận rợn người bắt nguồn từ một vụ án mạng kinh hoàng trong tòa nhà bỏ hoang.",
+        "image_url": "https://covers.openlibrary.org/b/id/7494452-L.jpg"
+    },
+    {
+        "name": "Thư",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 20,
+        "description": "Bản án vô hình của định kiến xã hội giáng xuống người em trai vô tội có anh trai đang thụ án tù chung thân vì tội ngộ sát.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/h/thu_biaao_bia1.jpg"
+    },
+    {
+        "name": "Bí Mật Của Naoko",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 22,
+        "description": "Vụ tai nạn xe buýt cướp đi sinh mạng người mẹ nhưng linh hồn cô lại tái sinh trong thân xác người con gái nhỏ, đặt người chồng vào tình thế éo le.",
+        "image_url": "https://bizweb.dktcdn.net/thumb/1024x1024/100/625/048/products/bimatcuanaoko01.jpg"
+    },
+    {
+        "name": "Phương Trình Hạ Chí",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 18,
+        "description": "Giáo sư Yukawa trở lại điều tra cái chết bí ẩn của một cựu cảnh sát tại một thị trấn ven biển đang xảy ra tranh chấp khai thác khoáng sản.",
+        "image_url": "https://covers.openlibrary.org/b/id/15177033-L.jpg"
+    },
+    {
+        "name": "Án Mạng Mười Lăm Năm",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 19,
+        "description": "Vụ án mạng của nữ giáo viên xinh đẹp tại một trường trung học danh tiếng và những bí mật đen tối của nhóm học sinh suốt 15 năm bị che giấu.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_32586.jpg"
+    },
+    {
+        "name": "Trước Khi Nhắm Mắt",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 17,
+        "description": "Bản năng sinh tồn và góc khuất tội lỗi bị phơi bày sau khi một vụ tai nạn giao thông kinh hoàng xảy ra mà người gây tai nạn thản nhiên bỏ trốn.",
+        "image_url": "https://covers.openlibrary.org/b/id/11227008-L.jpg"
+    },
+    {
+        "name": "Hoa Mộng Ảo",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 130000,
+        "rental_price_per_day": 3900,
+        "stock": 18,
+        "description": "Bí ẩn loài hoa bìm bìm màu vàng cấm kỵ mang độc tính gây nghiện và cái chết tức tưởi của ông lão chuyên nghiên cứu thực vật.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935235235014.jpg"
+    },
+    {
+        "name": "Ảo Dạ",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 16,
+        "description": "Được xem như phần tiếp nối tinh thần của 'Bạch Dạ Hành', theo dấu người phụ nữ quyến rũ nhưng tàn độc Shindo Mifuyu bước đi trong màn đêm tội ác.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/a/o/ao_da_1_2018_12_27_10_12_10.jpg"
+    },
+    {
+        "name": "Ma Nữ Của Laplace",
+        "author": "Higashino Keigo",
+        "category": "Trinh Thám",
+        "price": 155000,
+        "rental_price_per_day": 4700,
+        "stock": 17,
+        "description": "Hai vụ nhiễm độc khí hydro sulfide kỳ lạ tại hai suối nước nóng cách xa nhau, nơi cô gái trẻ bí ẩn có khả năng dự đoán chính xác đường đi của tự nhiên.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/m/a/ma_nu_cua_laplace_1_2018_10_29_09_28_23.JPG"
+    },
+    {
+        "name": "Ngôi Nhà Của Người Say Ngủ",
+        "author": "Higashino Keigo",
+        "category": "Tiểu thuyết",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 15,
+        "description": "Cuộc chiến giằng xé giữa khoa học, y đức và tình mẫu tử tột cùng khi người mẹ nhất quyết không chấp nhận con gái mình đã chết não.",
+        "image_url": "https://covers.openlibrary.org/b/id/6705718-L.jpg"
+    },
+    {
+        "name": "Mật Mã Da Vinci",
+        "author": "Dan Brown",
+        "category": "Trinh Thám",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 28,
+        "description": "Cơn sốt toàn cầu theo chân giáo sư Robert Langdon giải mã những biểu tượng bí ẩn trong các bức họa của Leonardo da Vinci để tìm kiếm Chén Thánh.",
+        "image_url": "https://covers.openlibrary.org/b/id/9255229-L.jpg"
+    },
+    {
+        "name": "Thiên Thần Và Ác Quỷ",
+        "author": "Dan Brown",
+        "category": "Trinh Thám",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 26,
+        "description": "Cuộc đua nghẹt thở tại Vatican ngăn chặn âm mưu kích nổ bom phản vật chất và sự trỗi dậy đáng sợ của hội kín Illuminati.",
+        "image_url": "https://covers.openlibrary.org/b/id/11408459-L.jpg"
+    },
+    {
+        "name": "Hỏa Ngục (Inferno)",
+        "author": "Dan Brown",
+        "category": "Trinh Thám",
+        "price": 185000,
+        "rental_price_per_day": 5600,
+        "stock": 24,
+        "description": "Robert Langdon thức dậy tại Florence trong tình trạng mất trí nhớ và bị truy sát, phải lần theo trường ca Địa Ngục của Dante để cứu nhân loại khỏi đại dịch.",
+        "image_url": "https://covers.openlibrary.org/b/id/9322673-L.jpg"
+    },
+    {
+        "name": "Biểu Tượng Thất Truyền",
+        "author": "Dan Brown",
+        "category": "Trinh Thám",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 20,
+        "description": "Hành trình giải mã những mật mã bí truyền của Hội Tam Điểm giấu kín dưới lòng thủ đô Washington D.C. trong vỏn vẹn mười hai giờ đồng hồ.",
+        "image_url": "https://covers.openlibrary.org/b/id/8373389-L.jpg"
+    },
+    {
+        "name": "Nguồn Cội (Origin)",
+        "author": "Dan Brown",
+        "category": "Trinh Thám",
+        "price": 195000,
+        "rental_price_per_day": 5900,
+        "stock": 22,
+        "description": "Chúng ta đến từ đâu và chúng ta đang đi về đâu? Câu hỏi lớn nhất của loài người đối diện với phát hiện chấn động của một nhà tương lai học.",
+        "image_url": "https://covers.openlibrary.org/b/id/11013590-L.jpg"
+    },
+    {
+        "name": "Điểm Dối Lừa",
+        "author": "Dan Brown",
+        "category": "Trinh Thám",
+        "price": 150000,
+        "rental_price_per_day": 4500,
+        "stock": 18,
+        "description": "Một khối thiên thạch chứa bằng chứng sự sống ngoài trái đất được phát hiện tại Bắc Cực mở ra cuộc tranh giành quyền lực tàn bạo tại Nhà Trắng.",
+        "image_url": "https://covers.openlibrary.org/b/id/14553479-L.jpg"
+    },
+    {
+        "name": "Pháo Đài Số",
+        "author": "Dan Brown",
+        "category": "Trinh Thám",
+        "price": 140000,
+        "rental_price_per_day": 4200,
+        "stock": 17,
+        "description": "Cỗ máy giải mã siêu việt của Cơ quan An ninh Quốc gia Mỹ (NSA) đối mặt với một đoạn mã độc bất khả xâm phạm đe dọa làm tê liệt toàn bộ tình báo Mỹ.",
+        "image_url": "https://covers.openlibrary.org/b/id/8396115-L.jpg"
+    },
+    {
+        "name": "Mười Người Da Đen Nhỏ",
+        "author": "Agatha Christie",
+        "category": "Trinh Thám",
+        "price": 105000,
+        "rental_price_per_day": 3200,
+        "stock": 30,
+        "description": "Tiểu thuyết trinh thám bán chạy nhất mọi thời đại: Mười vị khách bị cô lập trên hòn đảo hoang vắng lần lượt bỏ mạng theo đúng bài đồng dao cổ.",
+        "image_url": "https://covers.openlibrary.org/b/id/11172296-L.jpg"
+    },
+    {
+        "name": "Án Mạng Trên Sông Nile",
+        "author": "Agatha Christie",
+        "category": "Trinh Thám",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 25,
+        "description": "Kỳ nghỉ hè của thám tử lừng danh Hercule Poirot trên con tàu hơi nước Karnak biến thành hiện trường một vụ án mạng phức tạp vì ghen tuông và tiền bạc.",
+        "image_url": "https://covers.openlibrary.org/b/id/14066646-L.jpg"
+    },
+    {
+        "name": "Vụ Ám Sát Roger Ackroyd",
+        "author": "Agatha Christie",
+        "category": "Trinh Thám",
+        "price": 105000,
+        "rental_price_per_day": 3200,
+        "stock": 24,
+        "description": "Cú plot twist chấn động làm thay đổi lịch sử dòng truyện trinh thám thế giới, nơi người kể chuyện đưa độc giả vào chiếc bẫy tinh vi nhất.",
+        "image_url": "https://covers.openlibrary.org/b/id/13151356-L.jpg"
+    },
+    {
+        "name": "Án Mạng Ở Nhà Mục Sư",
+        "author": "Agatha Christie",
+        "category": "Trinh Thám",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 20,
+        "description": "Lần xuất hiện đầu tiên của quý bà thám tử Jane Marple với khả năng quan sát tâm lý làng quê sắc sảo phá vỡ vụ giết hại ngài Protheroe.",
+        "image_url": "https://covers.openlibrary.org/b/id/12996560-L.jpg"
+    },
+    {
+        "name": "Sherlock Holmes Toàn Tập (Tập 1)",
+        "author": "Arthur Conan Doyle",
+        "category": "Trinh Thám",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 28,
+        "description": "Tuyển tập mở đầu với 'Chiếc nhẫn tình cờ' (A Study in Scarlet) đưa thám tử vĩ đại số 221B phố Baker cùng bác sĩ Watson bước vào huyền thoại bất tử.",
+        "image_url": "https://covers.openlibrary.org/b/id/6717853-L.jpg"
+    },
+    {
+        "name": "Sherlock Holmes Toàn Tập (Tập 2)",
+        "author": "Arthur Conan Doyle",
+        "category": "Trinh Thám",
+        "price": 155000,
+        "rental_price_per_day": 4700,
+        "stock": 25,
+        "description": "Bao gồm kiệt tác 'Con chó của dòng họ Baskerville' rùng rợn trên cánh đồng hoang Dartmoor và các cuộc phiêu lưu ly kỳ bậc nhất.",
+        "image_url": "https://covers.openlibrary.org/b/id/9246429-L.jpg"
+    },
+    {
+        "name": "Sherlock Holmes Toàn Tập (Tập 3)",
+        "author": "Arthur Conan Doyle",
+        "category": "Trinh Thám",
+        "price": 150000,
+        "rental_price_per_day": 4500,
+        "stock": 24,
+        "description": "Cuộc đối đầu định mệnh tại thác Reichenbach với giáo sư Moriarty và màn trở về ngoạn mục của vị thám tử tài hoa.",
+        "image_url": "https://covers.openlibrary.org/b/id/9246467-L.jpg"
+    },
+    {
+        "name": "Trại Súc Vật",
+        "author": "George Orwell",
+        "category": "Khoa học viễn tưởng",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 30,
+        "description": "Truyện ngụ ngôn chính trị kinh điển vạch trần sự thoái hóa của quyền lực tuyệt đối qua câu chuyện nổi dậy của đàn gia súc trong trang trại.",
+        "image_url": "https://covers.openlibrary.org/b/id/11261770-L.jpg"
+    },
+    {
+        "name": "Tam Thể",
+        "author": "Lưu Từ Hân",
+        "category": "Khoa học viễn tưởng",
+        "price": 155000,
+        "rental_price_per_day": 4700,
+        "stock": 25,
+        "description": "Tiểu thuyết đoạt giải Hugo danh giá mở ra cuộc giao tiếp đầu tiên giữa nhân loại và nền văn minh Tam Thể đang tuyệt vọng tìm kiếm hành tinh sống mới.",
+        "image_url": "https://covers.openlibrary.org/b/id/359487-L.jpg"
+    },
+    {
+        "name": "Khu Rừng Đen Tối (Tam Thể II)",
+        "author": "Lưu Từ Hân",
+        "category": "Khoa học viễn tưởng",
+        "price": 185000,
+        "rental_price_per_day": 5600,
+        "stock": 22,
+        "description": "Học thuyết Khu rừng đen tối lạnh lùng của vũ trụ học xã hội và kế hoạch Người Diện Bích cứu vãn Trái Đất trước hạm đội người ngoài hành tinh.",
+        "image_url": "https://covers.openlibrary.org/b/id/10526598-L.jpg"
+    },
+    {
+        "name": "Tử Thần Sống Mãi (Tam Thể III)",
+        "author": "Lưu Từ Hân",
+        "category": "Khoa học viễn tưởng",
+        "price": 220000,
+        "rental_price_per_day": 6600,
+        "stock": 20,
+        "description": "Hồi kết hoành tráng mở rộng quy mô thời gian và không gian đa chiều, chứng kiến số phận bi tráng của vũ trụ bị sụp đổ chiều không gian.",
+        "image_url": "https://covers.openlibrary.org/b/id/7893958-L.jpg"
+    },
+    {
+        "name": "Chúa Tể Những Chiếc Nhẫn - Đoàn Hộ Nhẫn",
+        "author": "J.R.R. Tolkien",
+        "category": "Khoa học viễn tưởng",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 24,
+        "description": "Khởi đầu sử thi kỳ ảo vĩ đại nhất: Frodo Baggins gánh vác trọng trách tiêu hủy Chiếc Nhẫn Quyền Năng tại ngọn núi Diệt Vong.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935235242135.jpg"
+    },
+    {
+        "name": "Chúa Tể Những Chiếc Nhẫn - Hai Tòa Tháp",
+        "author": "J.R.R. Tolkien",
+        "category": "Khoa học viễn tưởng",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 20,
+        "description": "Đoàn hộ nhẫn bị phân tán, trận đánh Helm's Deep huyền thoại bùng nổ trong khi Frodo và Sam tiến sát sào huyệt hắc ám Mordor dưới sự dẫn đường của Gollum.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935235242142.jpg"
+    },
+    {
+        "name": "Chúa Tể Những Chiếc Nhẫn - Sự Trở Về Của Nhà Vua",
+        "author": "J.R.R. Tolkien",
+        "category": "Khoa học viễn tưởng",
+        "price": 195000,
+        "rental_price_per_day": 5900,
+        "stock": 20,
+        "description": "Trận chiến Minas Tirith định đoạt vận mệnh Trung Địa và lễ đăng quang của Aragorn trong ngày hòa bình lập lại.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935235242159.jpg"
+    },
+    {
+        "name": "Anh Chàng Hobbit",
+        "author": "J.R.R. Tolkien",
+        "category": "Khoa học viễn tưởng",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 25,
+        "description": "Chuyến phiêu lưu bất đắc dĩ của Bilbo Baggins cùng 13 chú lùn và pháp sư Gandalf đi đòi lại kho báu bị rồng lửa Smaug chiếm giữ.",
+        "image_url": "https://covers.openlibrary.org/b/id/14627509-L.jpg"
+    },
+    {
+        "name": "Sự Im Lặng Của Bầy Cừu",
+        "author": "Thomas Harris",
+        "category": "Trinh Thám",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 26,
+        "description": "Nữ tập sự FBI Clarice Starling phải thương lượng với bác sĩ tâm thần ăn thịt người Hannibal Lecter để lần ra kẻ giết người hàng loạt Buffalo Bill.",
+        "image_url": "https://covers.openlibrary.org/b/id/8580475-L.jpg"
+    },
+    {
+        "name": "Rồng Đỏ",
+        "author": "Thomas Harris",
+        "category": "Trinh Thám",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 20,
+        "description": "Sự xuất hiện đầu tiên của Hannibal Lecter khi điều tra viên Will Graham phải đối mặt với nỗi sợ hãi tột cùng để săn lùng tên sát nhân Chàng Tiên Răng.",
+        "image_url": "https://covers.openlibrary.org/b/id/6997898-L.jpg"
+    },
+    {
+        "name": "Hannibal",
+        "author": "Thomas Harris",
+        "category": "Trinh Thám",
+        "price": 155000,
+        "rental_price_per_day": 4700,
+        "stock": 18,
+        "description": "Bảy năm sau cuộc đào tẩu chấn động, Hannibal Lecter tái xuất tại Florence hoa lệ trong cuộc săn đuổi báo thù nguy hiểm.",
+        "image_url": "https://covers.openlibrary.org/b/id/8384202-L.jpg"
+    },
+    {
+        "name": "The Shining - Khách Sạn Kinh Hoàng",
+        "author": "Stephen King",
+        "category": "Trinh Thám",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 22,
+        "description": "Khách sạn Overlook cô lập giữa bão tuyết dần xâm chiếm tâm trí Jack Torrance, đẩy người cha yêu thương trở thành con quỷ khát máu truy sát gia đình.",
+        "image_url": "https://covers.openlibrary.org/b/id/12376585-L.jpg"
+    },
+    {
+        "name": "IT - Gã Hề Ma Quái",
+        "author": "Stephen King",
+        "category": "Trinh Thám",
+        "price": 185000,
+        "rental_price_per_day": 5600,
+        "stock": 20,
+        "description": "Thực thể cổ xưa đội lốt gã hề Pennywise thức tỉnh sau mỗi 27 năm gieo rắc kinh hoàng cho thị trấn Derry và sự dũng cảm của Hội Thất Bại.",
+        "image_url": "https://covers.openlibrary.org/b/id/8569284-L.jpg"
+    },
+    {
+        "name": "Dune - Xứ Cát",
+        "author": "Frank Herbert",
+        "category": "Khoa học viễn tưởng",
+        "price": 210000,
+        "rental_price_per_day": 6300,
+        "stock": 22,
+        "description": "Thiên sử thi khoa học viễn tưởng vĩ đại về hành tinh sa mạc Arrakis, nguồn hương dược quý giá nhất vũ trụ và sự trỗi dậy của Paul Atreides.",
+        "image_url": "https://covers.openlibrary.org/b/id/11481354-L.jpg"
+    },
+    {
+        "name": "Đắc Nhân Tâm",
+        "author": "Dale Carnegie",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 88000,
+        "rental_price_per_day": 2600,
+        "stock": 45,
+        "description": "Cuốn sách kỹ năng giao tiếp và đối nhân xử thế kinh điển nhất mọi thời đại, chỉ dẫn cách lắng nghe chân thành, khích lệ và thu phục lòng người.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/d/a/dac-nhan-tam_bia_file-in-02.jpg"
+    },
+    {
+        "name": "Quẳng Gánh Lo Đi Và Vui Sống",
+        "author": "Dale Carnegie",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 86000,
+        "rental_price_per_day": 2600,
+        "stock": 35,
+        "description": "Liều thuốc tinh thần diệu kỳ giúp xua tan căng thẳng, giải tỏa lo âu và tìm thấy niềm vui thanh thản trong từng khoảnh khắc hiện tại.",
+        "image_url": "https://covers.openlibrary.org/b/id/10829208-L.jpg"
+    },
+    {
+        "name": "Atomic Habits - Thói Quen Nguyên Tử",
+        "author": "James Clear",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 189000,
+        "rental_price_per_day": 5700,
+        "stock": 40,
+        "description": "Phương pháp khoa học xây dựng thói quen tốt và từ bỏ thói quen xấu: Chỉ cần cải thiện 1% mỗi ngày sẽ tạo nên sự thay đổi vĩ đại theo thời gian.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_1716.jpg"
+    },
+    {
+        "name": "Tư Duy Nhanh Và Chậm",
+        "author": "Daniel Kahneman",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 199000,
+        "rental_price_per_day": 6000,
+        "stock": 25,
+        "description": "Kiệt tác của giáo sư đoạt giải Nobel kinh tế giải mã hai hệ thống vận hành trí não: Hệ thống 1 trực giác nhanh nhạy và Hệ thống 2 lý trí chậm rãi.",
+        "image_url": "https://covers.openlibrary.org/b/id/13290711-L.jpg"
+    },
+    {
+        "name": "Nghệ Thuật Tinh Tế Của Việc Đếch Quan Tâm",
+        "author": "Mark Manson",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 32,
+        "description": "Góc nhìn thẳng thắn, hài hước và thực tế: Dừng việc theo đuổi sự hoàn hảo viển vông để dành sự quan tâm cho những điều thực sự quan trọng.",
+        "image_url": "https://covers.openlibrary.org/b/id/8231990-L.jpg"
+    },
+    {
+        "name": "Tuổi Trẻ Đáng Giá Bao Nhiêu?",
+        "author": "Rosie Nguyễn",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 38,
+        "description": "Cẩm nang truyền cảm hứng mạnh mẽ cho người trẻ: Học tập, làm việc, đi du lịch, đọc sách để không phải nuối tiếc những năm tháng thanh xuân tươi đẹp.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_239651.jpg"
+    },
+    {
+        "name": "7 Thói Quen Của Người Thành Đạt",
+        "author": "Stephen R. Covey",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 30,
+        "description": "Khung nguyên tắc chuyển đổi tư duy từ lệ thuộc sang độc lập và tương thuộc lẫn nhau, đặt nền tảng cho sự thành công bền vững trong sự nghiệp.",
+        "image_url": "https://covers.openlibrary.org/b/id/10079937-L.jpg"
+    },
+    {
+        "name": "Tâm Lý Học Về Tiền",
+        "author": "Morgan Housel",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 150000,
+        "rental_price_per_day": 4500,
+        "stock": 35,
+        "description": "19 câu chuyện ngắn hé lộ cách con người suy nghĩ về tiền bạc, cái tôi, lòng tham và hạnh phúc – những yếu tố quyết định sự thịnh vượng tài chính.",
+        "image_url": "https://covers.openlibrary.org/b/id/10389354-L.jpg"
+    },
+    {
+        "name": "Nghĩ Giàu Và Làm Giàu",
+        "author": "Napoleon Hill",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 30,
+        "description": "13 nguyên tắc thành công được đúc kết từ hơn 500 nhân vật kiệt xuất nhất nước Mỹ như Thomas Edison, Henry Ford, Andrew Carnegie.",
+        "image_url": "https://covers.openlibrary.org/b/id/14542536-L.jpg"
+    },
+    {
+        "name": "Hiểu Về Trái Tim",
+        "author": "Thầy Minh Niệm",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 35,
+        "description": "Tác phẩm chữa lành tâm hồn sâu sắc của thiền sư Minh Niệm giúp bạn nhận diện khổ đau, ghen tuông, tức giận để sống an lạc và yêu thương trọn vẹn.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/z/4/z4118763446785_cf4bc22d353b065bbb37e686de1f9207.jpg"
+    },
+    {
+        "name": "Sức Mạnh Của Hiện Tại",
+        "author": "Eckhart Tolle",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 28,
+        "description": "Chỉ dẫn thoát khỏi nhà tù của tâm trí và quá khứ đau buồn để an trú trong hiện tại Bây Giờ và Ở Đây, cội nguồn của bình an và hạnh phúc đích thực.",
+        "image_url": "https://covers.openlibrary.org/b/id/551262-L.jpg"
+    },
+    {
+        "name": "Một Lít Nước Mắt",
+        "author": "Kito Aya",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 75000,
+        "rental_price_per_day": 2300,
+        "stock": 30,
+        "description": "Nhật ký có thật chan chứa nước mắt và nghị lực phi thường của cô gái Nhật Bản 15 tuổi mắc bệnh thoái hóa tiểu não không phương cứu chữa.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935235242647.jpg"
+    },
+    {
+        "name": "Dám Bị Ghét",
+        "author": "Kishimi Ichiro & Koga Fumitake",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 32,
+        "description": "Cuộc đối thoại triết học Adler giữa chàng thanh niên và nhà triết gia: Tự do thực sự chỉ bắt đầu khi bạn dám can đảm đón nhận sự ghét bỏ từ người khác.",
+        "image_url": "https://covers.openlibrary.org/b/id/10873626-L.jpg"
+    },
+    {
+        "name": "Dám Hạnh Phúc",
+        "author": "Kishimi Ichiro & Koga Fumitake",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 120000,
+        "rental_price_per_day": 3600,
+        "stock": 26,
+        "description": "Phần tiếp nối của 'Dám Bị Ghét', hướng dẫn thực hành tâm lý học Adler vào giáo dục, tình yêu và công việc để lựa chọn hạnh phúc mỗi ngày.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935235234567.jpg"
+    },
+    {
+        "name": "Khéo Ăn Nói Sẽ Có Được Thiên Hạ",
+        "author": "Trác Nhã",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 98000,
+        "rental_price_per_day": 2900,
+        "stock": 35,
+        "description": "Bí quyết giao tiếp, thương lượng và ứng biến linh hoạt trong mọi tình huống giao tế xã hội để mở rộng các mối quan hệ chất lượng.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8936067599558-fix.jpg"
+    },
+    {
+        "name": "Hạt Giống Tâm Hồn (Tập 1)",
+        "author": "Jack Canfield & Mark Victor Hansen",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 68000,
+        "rental_price_per_day": 2000,
+        "stock": 30,
+        "description": "Tập hợp những mẩu chuyện nhỏ giàu tính nhân văn tiếp thêm niềm tin, nghị lực và tình yêu thương con người qua những hoàn cảnh thử thách.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_86285.jpg"
+    },
+    {
+        "name": "Đọc Vị Bất Kỳ Ai",
+        "author": "David J. Lieberman",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 89000,
+        "rental_price_per_day": 2700,
+        "stock": 28,
+        "description": "Phương pháp nắm bắt tâm lý, giải mã ngôn ngữ cơ thể và nhận biết sự dối trá của đối phương trong giao tiếp và đàm phán công việc.",
+        "image_url": "https://covers.openlibrary.org/b/id/743584-L.jpg"
+    },
+    {
+        "name": "Tâm Lý Học Đám Đông",
+        "author": "Gustave Le Bon",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 22,
+        "description": "Công trình kinh điển giải mã cơ chế tâm lý bầy đàn, sự bốc đồng và tính dễ bị kích động của đám đông dưới góc nhìn xã hội học sắc bén.",
+        "image_url": "https://covers.openlibrary.org/b/id/788435-L.jpg"
+    },
+    {
+        "name": "Tập Trung Sâu (Deep Work)",
+        "author": "Cal Newport",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 25,
+        "description": "Quy tắc vàng rèn luyện khả năng tập trung cao độ không bị xao nhãng trong một thế giới tràn ngập thông báo và mạng xã hội gây nghiện.",
+        "image_url": "https://covers.openlibrary.org/b/id/7988607-L.jpg"
+    },
+    {
+        "name": "Nghệ Thuật Giao Tiếp Để Thành Công",
+        "author": "Leil Lowndes",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 128000,
+        "rental_price_per_day": 3800,
+        "stock": 24,
+        "description": "92 thủ thuật đơn giản nhưng tinh tế giúp bạn tạo ấn tượng đầu tiên khó quên, kết nối tự nhiên và làm chủ mọi cuộc hội thoại.",
+        "image_url": "https://covers.openlibrary.org/b/id/58950-L.jpg"
+    },
+    {
+        "name": "Sức Mạnh Lòng Kiên Trì (Grit)",
+        "author": "Angela Duckworth",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 155000,
+        "rental_price_per_day": 4700,
+        "stock": 20,
+        "description": "Nghiên cứu tâm lý học chứng minh đam mê bền bỉ và lòng kiên trì dài hạn mới là yếu tố quyết định thành công chứ không phải tài năng bẩm sinh.",
+        "image_url": "https://covers.openlibrary.org/b/id/7438753-L.jpg"
+    },
+    {
+        "name": "Đừng Lựa Chọn An Nhàn Khi Còn Trẻ",
+        "author": "Cảnh Thiên",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 92000,
+        "rental_price_per_day": 2800,
+        "stock": 35,
+        "description": "Lời cảnh tỉnh thôi thúc người trẻ bước ra khỏi vùng an toàn, dám dấn thân nỗ lực hết mình để tương lai không phải nuốt đắng cay.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/d/u/dung-lua-chon-an-nhan-khi-con-tre-_tai-ban_.jpg"
+    },
+    {
+        "name": "Khi Hơi Thở Hóa Thinh Không",
+        "author": "Paul Kalanithi",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 119000,
+        "rental_price_per_day": 3600,
+        "stock": 28,
+        "description": "Hồi ký lay động lòng người của bác sĩ phẫu thuật thần kinh trẻ tuổi đối diện với căn bệnh ung thư phổi giai đoạn cuối để định nghĩa lại ý nghĩa sự sống.",
+        "image_url": "https://covers.openlibrary.org/b/id/11463139-L.jpg"
+    },
+    {
+        "name": "Tôi Tự Học",
+        "author": "Thu Giang Nguyễn Duy Cần",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 75000,
+        "rental_price_per_day": 2300,
+        "stock": 25,
+        "description": "Tác phẩm bất hủ của học giả Nguyễn Duy Cần đúc kết phương pháp tự học tinh hoa, rèn luyện óc phán đoán và tự do tư tưởng đích thực.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974177708.jpg"
+    },
+    {
+        "name": "Óc Sáng Suốt",
+        "author": "Thu Giang Nguyễn Duy Cần",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 68000,
+        "rental_price_per_day": 2000,
+        "stock": 22,
+        "description": "Chỉ dẫn rèn luyện tư duy logic, thói quen suy xét cặn kẽ và tránh xa những định kiến, sai lầm tâm lý thường gặp trong cuộc sống.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_225207.jpg"
+    },
+    {
+        "name": "Thuật Xử Thế Của Người Xưa",
+        "author": "Thu Giang Nguyễn Duy Cần",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 78000,
+        "rental_price_per_day": 2300,
+        "stock": 20,
+        "description": "Đúc rút đạo xử thế phương Đông: nhu hòa, khiêm tốn, biết người biết ta để sống hòa hợp và giữ trọn nhân cách giữa dòng đời biến chuyển.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_225520.jpg"
+    },
+    {
+        "name": "Càng Kỷ Luật Càng Tự Do",
+        "author": "Vãn Tình",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 105000,
+        "rental_price_per_day": 3200,
+        "stock": 35,
+        "description": "Bài học quý giá về tính tự giác, quản trị thời gian và cảm xúc: Chỉ khi bạn đủ kỷ luật với bản thân thì bạn mới có được sự tự do lựa chọn cuộc đời.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/c/o/cover_c_ng-k_-lu_t_-c_ng-t_-do.jpg"
+    },
+    {
+        "name": "Bạn Đắt Giá Bao Nhiêu?",
+        "author": "Vãn Tình",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 99000,
+        "rental_price_per_day": 3000,
+        "stock": 35,
+        "description": "Lời nhắn nhủ sâu sắc dành cho phụ nữ: Hãy sống độc lập, tự chủ tài chính và biết trân trọng giá trị bản thân để được đối xử xứng đáng.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/b/a/bandatgiabaonhieu.jpg"
+    },
+    {
+        "name": "Khí Chất Tạo Nên Vẻ Đẹp Của Người Phụ Nữ",
+        "author": "Vãn Tình",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 109000,
+        "rental_price_per_day": 3300,
+        "stock": 30,
+        "description": "Khám phá nét cuốn hút xuất phát từ tri thức, sự tự tin và lòng bao dung, giúp phái đẹp luôn tỏa sáng rạng rỡ bất chấp thời gian.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/k/h/khi-chat-bao-nhieu-hanh-phuc-bay-nhieu.jpg"
+    },
+    {
+        "name": "Lấy Tình Thâm Mà Chuộc Bạc Bẽo",
+        "author": "Vãn Tình",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 24,
+        "description": "Những tản văn chân thật về hôn nhân, gia đình và các mối quan hệ xã hội giúp ta giữ được tâm thái điềm tĩnh trước sự vô tình của người đời.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_16198.jpg"
+    },
+    {
+        "name": "Chữa Lành Đứa Trẻ Bên Trong Bạn",
+        "author": "Thích Nhất Hạnh",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 32,
+        "description": "Thiền sư Thích Nhất Hạnh hướng dẫn cách ôm ấp, lắng nghe và chuyển hóa những vết thương thời thơ ấu bằng năng lượng chánh niệm và tình thương.",
+        "image_url": "https://covers.openlibrary.org/b/id/12467159-L.jpg"
+    },
+    {
+        "name": "Giận",
+        "author": "Thích Nhất Hạnh",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 30,
+        "description": "Nghệ thuật làm dịu cơn thịnh nộ, chuyển hóa cảm xúc tiêu cực thành tình thương để khôi phục sự hòa hợp trong các mối quan hệ thân thiết.",
+        "image_url": "https://covers.openlibrary.org/b/id/824062-L.jpg"
+    },
+    {
+        "name": "An Lạc Từng Bước Chân",
+        "author": "Thích Nhất Hạnh",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 75000,
+        "rental_price_per_day": 2300,
+        "stock": 28,
+        "description": "Thực tập hơi thở có ý thức và bước đi chánh niệm giữa cuộc sống bận rộn để tìm lại sự thanh tịnh trong từng nhịp thở.",
+        "image_url": "https://covers.openlibrary.org/b/id/369473-L.jpg"
+    },
+    {
+        "name": "Phép Màu Của Sự Tỉnh Thức",
+        "author": "Thích Nhất Hạnh",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 25,
+        "description": "Tác phẩm chắt lọc những hướng dẫn giản dị nhưng mầu nhiệm về thiền tập trong đời sống thường nhật từ rửa bát, uống trà đến nói cười.",
+        "image_url": "https://covers.openlibrary.org/b/id/8262944-L.jpg"
+    },
+    {
+        "name": "Nói Nhiều Không Bằng Nói Đúng",
+        "author": "21st Century Publishing House",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 78000,
+        "rental_price_per_day": 2300,
+        "stock": 28,
+        "description": "Nghệ thuật nói năng ngắn gọn, đúng trọng tâm và chạm đến tâm lý người nghe, tránh những lời dài dòng sáo rỗng gây phản cảm.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_22478.jpg"
+    },
+    {
+        "name": "Thao Túng Tâm Lý",
+        "author": "Shannon Thomas",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 30,
+        "description": "Nhận diện những hành vi lạm dụng tâm lý độc hại (gaslighting) và quy trình từng bước phục hồi sức khỏe tinh thần sau tổn thương.",
+        "image_url": "https://covers.openlibrary.org/b/id/10488038-L.jpg"
+    },
+    {
+        "name": "Đời Thay Đổi Khi Chúng Ta Thay Đổi",
+        "author": "Andrew Matthews",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 72000,
+        "rental_price_per_day": 2200,
+        "stock": 26,
+        "description": "Những tranh vẽ hài hước và triết lý sống lạc quan chỉ ra rằng hạnh phúc không phụ thuộc vào hoàn cảnh mà bắt đầu từ góc nhìn của bạn.",
+        "image_url": "https://covers.openlibrary.org/b/id/1054790-L.jpg"
+    },
+    {
+        "name": "Ai Lấy Miếng Pho Mát Của Tôi?",
+        "author": "Spencer Johnson",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 60000,
+        "rental_price_per_day": 1800,
+        "stock": 30,
+        "description": "Câu chuyện ngụ ngôn kinh điển về hai chú chuột và hai người tí hon trong mê cung, dạy cách thích ứng nhanh chóng trước mọi biến cố cuộc đời.",
+        "image_url": "https://covers.openlibrary.org/b/id/258839-L.jpg"
+    },
+    {
+        "name": "Cứ Thong Thả Rồi Đời Sẽ Ổn",
+        "author": "Mari Tamagawa",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 89000,
+        "rental_price_per_day": 2700,
+        "stock": 25,
+        "description": "Chuyên gia tâm lý học lâm sàng Nhật Bản hướng dẫn cách rũ bỏ gánh nặng kỳ vọng và đối xử dịu dàng với chính bản thân mình.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/9/7/9786045522707.jpg"
+    },
+    {
+        "name": "Tư Duy Ngược",
+        "author": "Nguyễn Anh Dũng",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 99000,
+        "rental_price_per_day": 3000,
+        "stock": 28,
+        "description": "Đột phá tư duy lối mòn, nhìn nhận vấn đề từ góc độ trái ngược để khám phá những cơ hội bất ngờ và giải pháp sáng tạo vượt trội.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/9/7/9786043440287.jpg"
+    },
+    {
+        "name": "Cha Giàu Cha Nghèo (Tập 1)",
+        "author": "Robert T. Kiyosaki",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 40,
+        "description": "Cuốn sách tài chính cá nhân số 1 thế giới phá vỡ lầm tưởng về thu nhập cao, dạy tư duy phân biệt giữa tài sản và tiêu sản để đạt tự do tài chính.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_33503.jpg"
+    },
+    {
+        "name": "Cha Giàu Cha Nghèo - Kim Tứ Đồ (Tập 2)",
+        "author": "Robert T. Kiyosaki",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 35,
+        "description": "Bản đồ hướng nghiệp chỉ dẫn con đường chuyển dịch từ góc Làm thuê (E) hoặc Tự làm chủ (S) sang góc Chủ doanh nghiệp (B) và Nhà đầu tư (I).",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_33502.jpg"
+    },
+    {
+        "name": "Cha Giàu Cha Nghèo - Hướng Dẫn Đầu Tư (Tập 3)",
+        "author": "Robert T. Kiyosaki",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 28,
+        "description": "Những quy tắc đầu tư khôn ngoan của người giàu để biến thu nhập kiếm được thành thu nhập thụ động bền vững theo năm tháng.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_33501.jpg"
+    },
+    {
+        "name": "Nhà Đầu Tư Thông Minh",
+        "author": "Benjamin Graham",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 210000,
+        "rental_price_per_day": 6300,
+        "stock": 30,
+        "description": "Kinh thánh của phương pháp đầu tư giá trị do người thầy của Warren Buffett chắp bút, hướng dẫn xác định biên độ an toàn và kiềm chế cảm xúc.",
+        "image_url": "https://covers.openlibrary.org/b/id/36434-L.jpg"
+    },
+    {
+        "name": "Bước Đi Ngẫu Nhiên Trên Phố Wall",
+        "author": "Burton G. Malkiel",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 195000,
+        "rental_price_per_day": 5900,
+        "stock": 22,
+        "description": "Cẩm nang đầu tư thị trường chứng khoán chứng minh tính hiệu quả của chiến lược mua và nắm giữ quỹ chỉ số chi phí thấp dài hạn.",
+        "image_url": "https://covers.openlibrary.org/b/id/246978-L.jpg"
+    },
+    {
+        "name": "Từ Tốt Đến Vĩ Đại",
+        "author": "Jim Collins",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 28,
+        "description": "Công trình nghiên cứu kinh điển lý giải vì sao một số công ty có thể bứt phá từ mức tốt lên mức vĩ đại và duy trì sự xuất sắc qua nhiều thập kỷ.",
+        "image_url": "https://covers.openlibrary.org/b/id/7431270-L.jpg"
+    },
+    {
+        "name": "Xây Dựng Để Trường Tồn",
+        "author": "Jim Collins & Jerry I. Porras",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 24,
+        "description": "Khám phá những thói quen và triết lý cốt lõi của 18 tập đoàn hàng đầu thế giới giữ vững vị thế tiên phong qua hàng trăm năm biến động.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8934974179450.jpg"
+    },
+    {
+        "name": "Khởi Nghiệp Tinh Gọn (The Lean Startup)",
+        "author": "Eric Ries",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 155000,
+        "rental_price_per_day": 4700,
+        "stock": 30,
+        "description": "Mô hình khởi nghiệp hiện đại áp dụng vòng lặp Xây dựng - Đo lường - Học hỏi để tạo ra sản phẩm khả dụng tối thiểu (MVP) và thích ứng nhanh chóng.",
+        "image_url": "https://covers.openlibrary.org/b/id/7104760-L.jpg"
+    },
+    {
+        "name": "Không Đến Một (Zero to One)",
+        "author": "Peter Thiel & Blake Masters",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 26,
+        "description": "Nhà sáng lập PayPal và nhà đầu tư mạo hiểm hàng đầu chia sẻ bí quyết kiến tạo doanh nghiệp độc quyền sáng tạo thay vì sao chép cạnh tranh.",
+        "image_url": "https://covers.openlibrary.org/b/id/9002334-L.jpg"
+    },
+    {
+        "name": "Quản Trị Marketing",
+        "author": "Philip Kotler",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 350000,
+        "rental_price_per_day": 10500,
+        "stock": 15,
+        "description": "Giáo trình kinh điển của cha đẻ ngành tiếp thị hiện đại, cung cấp hệ thống lý thuyết toàn diện về nghiên cứu thị trường, định vị và hành vi khách hàng.",
+        "image_url": "https://covers.openlibrary.org/b/id/13673341-L.jpg"
+    },
+    {
+        "name": "Tiền Làm Chủ Cuộc Chơi",
+        "author": "Tony Robbins",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 260000,
+        "rental_price_per_day": 7800,
+        "stock": 20,
+        "description": "7 bước làm chủ tài chính cá nhân được đúc kết từ cuộc phỏng vấn 50 bộ óc tài chính vĩ đại nhất như Ray Dalio, Warren Buffett, Carl Icahn.",
+        "image_url": "https://covers.openlibrary.org/b/id/8051347-L.jpg"
+    },
+    {
+        "name": "Dốc Hết Trái Tim (Onward)",
+        "author": "Howard Schultz",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 22,
+        "description": "Hành trình biến một quán cà phê nhỏ ở Seattle thành đế chế Starbucks toàn cầu và bài học lãnh đạo giữ vững linh hồn thương hiệu trong khủng hoảng.",
+        "image_url": "https://covers.openlibrary.org/b/id/6715181-L.jpg"
+    },
+    {
+        "name": "Gã Nghiện Giày (Shoe Dog)",
+        "author": "Phil Knight",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 25,
+        "description": "Tự truyện chân thật, xúc động của nhà sáng lập Nike về những ngày đầu vay mượn 50 đô la từ cha để bán giày từ cốp xe ô tô.",
+        "image_url": "https://covers.openlibrary.org/b/id/8858487-L.jpg"
+    },
+    {
+        "name": "Tỷ Phú Bán Giày (Delivering Happiness)",
+        "author": "Tony Hsieh",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 20,
+        "description": "Văn hóa doanh nghiệp độc đáo lấy dịch vụ khách hàng phi thường làm trọng tâm giúp Zappos đạt doanh thu hơn 1 tỷ đô la và được Amazon mua lại.",
+        "image_url": "https://covers.openlibrary.org/b/id/6956287-L.jpg"
+    },
+    {
+        "name": "Chiến Lược Đại Dương Xanh",
+        "author": "W. Chan Kim & Renée Mauborgne",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 160000,
+        "rental_price_per_day": 4800,
+        "stock": 25,
+        "description": "Mô hình kinh doanh mở ra khoảng trống thị trường mới chưa ai khai phá, biến cạnh tranh trở nên không còn ý nghĩa bằng việc đổi mới giá trị.",
+        "image_url": "https://covers.openlibrary.org/b/id/8219313-L.jpg"
+    },
+    {
+        "name": "Kinh Tế Học Hài Hước (Freakonomics)",
+        "author": "Steven D. Levitt & Stephen J. Dubner",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 24,
+        "description": "Giải mã các hiện tượng xã hội bất ngờ bằng dữ liệu kinh tế học: từ động cơ của kẻ lừa đảo đến nguyên nhân thực sự khiến tội phạm suy giảm.",
+        "image_url": "https://covers.openlibrary.org/b/id/11172914-L.jpg"
+    },
+    {
+        "name": "Nguyên Tắc (Principles)",
+        "author": "Ray Dalio",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 295000,
+        "rental_price_per_day": 8900,
+        "stock": 20,
+        "description": "Hệ thống nguyên tắc sống và làm việc dựa trên sự thật triệt để và minh bạch tuyệt đối của nhà sáng lập quỹ đầu tư Bridgewater Associates.",
+        "image_url": "https://covers.openlibrary.org/b/id/8315355-L.jpg"
+    },
+    {
+        "name": "Tư Duy Như Một Kẻ Lập Dị",
+        "author": "Steven D. Levitt & Stephen J. Dubner",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 20,
+        "description": "Phương pháp tư duy khác biệt, rũ bỏ định kiến để giải quyết những bài toán phức tạp một cách đơn giản và sáng tạo bất ngờ.",
+        "image_url": "https://covers.openlibrary.org/b/id/10309170-L.jpg"
+    },
+    {
+        "name": "Điểm Bùng Phát (The Tipping Point)",
+        "author": "Malcolm Gladwell",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 22,
+        "description": "Lý giải cách một ý tưởng nhỏ, một xu hướng hay một thông điệp xã hội có thể lan truyền bùng nổ như một đại dịch thông qua nhóm người kết nối.",
+        "image_url": "https://covers.openlibrary.org/b/id/10873292-L.jpg"
+    },
+    {
+        "name": "Những Kẻ Xuất Chúng (Outliers)",
+        "author": "Malcolm Gladwell",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 25,
+        "description": "Phân tích quy luật 10.000 giờ luyện tập cùng những cơ hội lịch sử và hoàn cảnh văn hóa đứng sau thành công phi thường của Bill Gates hay Beatles.",
+        "image_url": "https://covers.openlibrary.org/b/id/10021591-L.jpg"
+    },
+    {
+        "name": "Trong Chớp Mắt (Blink)",
+        "author": "Malcolm Gladwell",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 20,
+        "description": "Sức mạnh của tư duy trực giác chớp nhoáng trong hai giây đầu tiên và cách rèn luyện khả năng phán đoán chính xác mà không cần phân tích rườm rà.",
+        "image_url": "https://covers.openlibrary.org/b/id/14421850-L.jpg"
+    },
+    {
+        "name": "Thế Giới Phẳng",
+        "author": "Thomas L. Friedman",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 225000,
+        "rental_price_per_day": 6800,
+        "stock": 18,
+        "description": "Công trình kinh điển về toàn cầu hóa thế kỷ 21, nơi công nghệ internet và chuỗi cung ứng san phẳng sân chơi giữa các quốc gia và cá nhân.",
+        "image_url": "https://covers.openlibrary.org/b/id/10160383-L.jpg"
+    },
+    {
+        "name": "Nóng, Phẳng, Chật",
+        "author": "Thomas L. Friedman",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 215000,
+        "rental_price_per_day": 6500,
+        "stock": 16,
+        "description": "Thách thức của thế giới trước biến đổi khí hậu, bùng nổ dân số và cơ hội kinh tế khổng lồ từ cuộc cách mạng công nghệ năng lượng xanh.",
+        "image_url": "https://covers.openlibrary.org/b/isbn/9780374166854-L.jpg"
+    },
+    {
+        "name": "Cổ Phiếu Thường, Lợi Nhuận Phi Thường",
+        "author": "Philip A. Fisher",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 22,
+        "description": "Phương pháp chọn cổ phiếu tăng trưởng thông qua 15 tiêu chí đánh giá năng lực ban điều hành và triển vọng dài hạn của doanh nghiệp.",
+        "image_url": "https://covers.openlibrary.org/b/id/788750-L.jpg"
+    },
+    {
+        "name": "Phương Pháp Đầu Tư Warren Buffett",
+        "author": "Robert G. Hagstrom",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 25,
+        "description": "Tổng kết triết lý kinh doanh và 12 nguyên tắc cốt lõi giúp nhà hiền triết vùng Omaha xây dựng khối tài sản hàng trăm tỷ đô la.",
+        "image_url": "https://covers.openlibrary.org/b/id/9700984-L.jpg"
+    },
+    {
+        "name": "Làm Giàu Từ Chứng Khoán",
+        "author": "William J. O'Neil",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 250000,
+        "rental_price_per_day": 7500,
+        "stock": 20,
+        "description": "Hệ thống đầu tư CANSLIM lừng danh kết hợp giữa phân tích cơ bản doanh nghiệp và mô hình biểu đồ kỹ thuật đón đầu siêu cổ phiếu.",
+        "image_url": "https://covers.openlibrary.org/b/id/5934897-L.jpg"
+    },
+    {
+        "name": "Thuật Lãnh Đạo 360 Độ",
+        "author": "John C. Maxwell",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 24,
+        "description": "Cách tạo ảnh hưởng tích cực từ bất kỳ vị trí nào trong tổ chức: lãnh đạo cấp trên, dẫn dắt đồng nghiệp và phát triển nhân viên cấp dưới.",
+        "image_url": "https://covers.openlibrary.org/b/id/538005-L.jpg"
+    },
+    {
+        "name": "21 Nguyên Tắc Vàng Của Nghệ Thuật Lãnh Đạo",
+        "author": "John C. Maxwell",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 130000,
+        "rental_price_per_day": 3900,
+        "stock": 25,
+        "description": "Những quy luật trường tồn về thuật dùng người, xây dựng lòng tin và trao quyền để trở thành nhà lãnh đạo xuất chúng được kính trọng.",
+        "image_url": "https://covers.openlibrary.org/b/id/1465659-L.jpg"
+    },
+    {
+        "name": "Tuần Làm Việc 4 Giờ",
+        "author": "Timothy Ferriss",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 25,
+        "description": "Bản thiết kế lối sống tự do mới (New Rich): Tự động hóa kinh doanh, thuê ngoài công việc và du lịch vòng quanh thế giới mà không cần chờ đến tuổi nghỉ hưu.",
+        "image_url": "https://covers.openlibrary.org/b/id/539652-L.jpg"
+    },
+    {
+        "name": "Kinh Doanh Theo Mạng Dành Cho Thế Hệ Mới",
+        "author": "Robert T. Kiyosaki",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 98000,
+        "rental_price_per_day": 2900,
+        "stock": 22,
+        "description": "Lý giải vì sao mô hình tiếp thị mạng lưới là trường học kinh doanh thực tế dạy kỹ năng lãnh đạo và vượt qua nỗi sợ từ chối.",
+        "image_url": "https://covers.openlibrary.org/b/id/509168-L.jpg"
+    },
+    {
+        "name": "Bí Quyết Gây Dựng Cơ Nghiệp Bạc Tỷ",
+        "author": "Adam Khoo",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 20,
+        "description": "Chiến lược khởi nghiệp với số vốn khiêm tốn của triệu phú trẻ người Singapore, tập trung vào marketing tạo dòng tiền và tối ưu chi phí.",
+        "image_url": "https://covers.openlibrary.org/b/id/8717973-L.jpg"
+    },
+    {
+        "name": "Để Xây Dựng Doanh Nghiệp Hiệu Quả",
+        "author": "Michael E. Gerber",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 120000,
+        "rental_price_per_day": 3600,
+        "stock": 24,
+        "description": "Cuốn sách thức tỉnh người làm nghề: Đừng để công việc kinh doanh biến bạn thành nô lệ, hãy xây dựng quy trình hệ thống để doanh nghiệp tự vận hành.",
+        "image_url": "https://covers.openlibrary.org/b/id/684209-L.jpg"
+    },
+    {
+        "name": "Bí Mật Chuyên Gia (Expert Secrets)",
+        "author": "Russell Brunson",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 185000,
+        "rental_price_per_day": 5600,
+        "stock": 20,
+        "description": "Cách đóng gói kiến thức, chuyên môn của bạn thành thông điệp giá trị để xây dựng phong trào và kiếm tiền từ việc chia sẻ kiến thức.",
+        "image_url": "https://covers.openlibrary.org/b/id/14464680-L.jpg"
+    },
+    {
+        "name": "Bí Mật Dotcom (Dotcom Secrets)",
+        "author": "Russell Brunson",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 22,
+        "description": "Quy trình thiết kế phễu bán hàng online tối ưu hóa chuyển đổi và gia tăng giá trị trọn đời của khách hàng cho doanh nghiệp internet.",
+        "image_url": "https://covers.openlibrary.org/b/id/13442898-L.jpg"
+    },
+    {
+        "name": "Tiền Đẻ Ra Tiền",
+        "author": "Duncan Bannatyne",
+        "category": "Kinh tế & Khởi nghiệp",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 20,
+        "description": "Nhà đầu tư chương trình Dragons' Den chia sẻ cách thức quản lý ngân sách gia đình, thanh toán nợ nần và đầu tư thông minh để gia tăng tích lũy.",
+        "image_url": "https://covers.openlibrary.org/b/id/10314251-L.jpg"
+    },
+    {
+        "name": "Thám Tử Lừng Danh Conan - Tập 1",
+        "author": "Gosho Aoyama",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 50,
+        "description": "Mở đầu huyền thoại trinh thám: Chàng thám tử trung học Kudo Shinichi bị Tổ chức Áo Đen đầu độc teo nhỏ thành cậu bé tiểu học Edogawa Conan.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/h/tham-tu-lung-danh-conan_ban-nang-cap_bia_bookmark_tap-1.jpg"
+    },
+    {
+        "name": "Thám Tử Lừng Danh Conan - Tập 50",
+        "author": "Gosho Aoyama",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 45,
+        "description": "Những vụ án hóc búa đan cài đầu mối về các thành viên cấp cao của Áo Đen cùng cuộc đối đầu nghẹt thở giữa Conan và siêu trộm Kaito Kid.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/h/tham-tu-lung-danh-conan_ban-nang-cap_tap-50_bia_bookmark.jpg"
+    },
+    {
+        "name": "Thám Tử Lừng Danh Conan - Tập 100",
+        "author": "Gosho Aoyama",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 40,
+        "description": "Cột mốc lịch sử tập 100 với cuộc chạm trán trực diện giữa FBI và Tổ chức Áo Đen, hé lộ thêm nhiều bí ẩn xoay quanh nhân vật chỉ huy RUM.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/h/tham-tu-lung-danh-conan---tap-100---ban-thuong.jpg"
+    },
+    {
+        "name": "Doraemon - Tập 1",
+        "author": "Fujiko F. Fujio",
+        "category": "Manga - Comic",
+        "price": 25000,
+        "rental_price_per_day": 800,
+        "stock": 50,
+        "description": "Chú mèo máy thông minh Doraemon từ thế kỷ 22 chui lên từ ngăn kéo bàn học để giúp đỡ cậu bé hậu đậu Nobita thay đổi số phận.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935244884227_1.jpg"
+    },
+    {
+        "name": "Doraemon - Tập 20",
+        "author": "Fujiko F. Fujio",
+        "category": "Manga - Comic",
+        "price": 25000,
+        "rental_price_per_day": 800,
+        "stock": 45,
+        "description": "Tuyển tập những câu chuyện bảo bối thần kỳ thú vị, đầy ắp tiếng cười tuổi thơ và những bài học tình bạn sâu sắc của nhóm bạn Nobita.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/d/o/doraemon---chu-meo-may-den-tu-tuong-lai-tap-20.jpg"
+    },
+    {
+        "name": "Doraemon - Tập 45",
+        "author": "Fujiko F. Fujio",
+        "category": "Manga - Comic",
+        "price": 25000,
+        "rental_price_per_day": 800,
+        "stock": 45,
+        "description": "Tập truyện ngắn cuối cùng trong bộ truyện gốc của tác giả Fujiko F. Fujio, chứa đựng những câu chuyện lắng đọng về tình bạn và lòng nhân ái.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/9/7/9786042407472.jpg"
+    },
+    {
+        "name": "Doraemon Truyện Dài - Chú Khủng Long Của Nobita",
+        "author": "Fujiko F. Fujio",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 40,
+        "description": "Chuyến phiêu lưu trở về kỷ Phấn Trắng để đưa chú khủng long Pisuke đáng yêu trở về môi trường sống tự nhiên trước sự truy đuổi của bọn săn trộm.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935244884678_2.jpg"
+    },
+    {
+        "name": "Doraemon Truyện Dài - Nobita Và Lâu Đài Dưới Đáy Biển",
+        "author": "Fujiko F. Fujio",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 35,
+        "description": "Khám phá thế giới đại dương bí ẩn tại vùng Tam giác quỷ Bermuda và ngăn chặn cỗ máy hủy diệt Pozeidong giải cứu Trái Đất.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/d/o/doraemon_truyen_dai_tap_4_tb_202.jpg"
+    },
+    {
+        "name": "One Piece - Tập 1: Romance Dawn",
+        "author": "Eiichiro Oda",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 45,
+        "description": "Chàng trai người cao su Monkey D. Luffy dong buồm ra khơi, khởi đầu hành trình vĩ đại tìm kiếm kho báu huyền thoại One Piece và trở thành Vua Hải Tặc.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/o/n/one-piece_bia_tap-1_tb-2025.jpg"
+    },
+    {
+        "name": "One Piece - Tập 50: Lại Đến",
+        "author": "Eiichiro Oda",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 35,
+        "description": "Trận chiến nảy lửa tại Thriller Bark chống lại Thất Vũ Hải Gekko Moriah và sự gia nhập của nhạc công xương khô Brook.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935244865585.jpg"
+    },
+    {
+        "name": "One Piece - Tập 100: Haoshoku",
+        "author": "Eiichiro Oda",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 40,
+        "description": "Trận chiến đỉnh cao tại Wano Quốc trên mái vòm Onigashima: Thế hệ tồi tệ đối đầu trực diện hai Tứ Hoàng Kaido và Big Mom.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/o/n/one-piece_tap-100_tb-2025.jpg"
+    },
+    {
+        "name": "Bảy Viên Ngọc Rồng (Dragon Ball) - Tập 1",
+        "author": "Akira Toriyama",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 45,
+        "description": "Cậu bé có đuôi khỉ Son Goku gặp gỡ cô gái Bulma và cùng nhau bước vào cuộc phiêu lưu thu thập 7 viên ngọc rồng để triệu hồi Rồng Thần.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/d/r/dragon-ball-7-vien-ngoc-rong_bia_tap-1_tb-2025.jpg"
+    },
+    {
+        "name": "Bảy Viên Ngọc Rồng (Dragon Ball) - Tập 21",
+        "author": "Akira Toriyama",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 35,
+        "description": "Cuộc đụng độ khốc liệt trên hành tinh Namek chống lại đội đặc nhiệm Ginyu và màn thức tỉnh Super Saiyan huyền thoại trước bạo chúa Frieza.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935244864762.jpg"
+    },
+    {
+        "name": "Bảy Viên Ngọc Rồng (Dragon Ball) - Tập 42",
+        "author": "Akira Toriyama",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 40,
+        "description": "Hồi kết hoành tráng của trận chiến tiêu diệt Ma Bưu (Kid Buu) bằng quả cầu Genki tụ hội niềm tin và năng lượng của toàn bộ cư dân Trái Đất.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/d/r/dragon-ball_tap-42_tb-2025.jpg"
+    },
+    {
+        "name": "Thanh Gươm Diệt Quỷ (Kimetsu no Yaiba) - Tập 1",
+        "author": "Koyoharu Gotouge",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 45,
+        "description": "Bi kịch gia đình bị quỷ sát hại khiến Kamado Tanjiro quyết tâm gia nhập Sát Quỷ Đội để tìm cách biến em gái Nezuko trở lại thành người.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/h/thanh-guom-diet-quy-tap-1_2.jpg"
+    },
+    {
+        "name": "Thanh Gươm Diệt Quỷ (Kimetsu no Yaiba) - Tập 10",
+        "author": "Koyoharu Gotouge",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 35,
+        "description": "Trận tử chiến nghẹt thở tại Phố Đèn Đỏ cùng Âm Trụ Uzui Tengen đối đầu Thượng Huyền Lục Daki và Gyutaro.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/h/thanh-guom-diet-quy_tap-10_tb-2025.jpg"
+    },
+    {
+        "name": "Thanh Gươm Diệt Quỷ (Kimetsu no Yaiba) - Tập 23",
+        "author": "Koyoharu Gotouge",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 40,
+        "description": "Hồi kết bi tráng nơi toàn bộ Sát Quỷ Đội dốc cạn sinh lực đón ánh bình minh tiêu diệt chúa quỷ Kibutsuji Muzan.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/h/thanh-guom-diet-quy_tap-23_tb-2025.jpg"
+    },
+    {
+        "name": "Chú Thuật Hồi Chiến (Jujutsu Kaisen) - Tập 0",
+        "author": "Gege Akutami",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 38,
+        "description": "Câu chuyện về chú thuật sư đặc cấp Okkotsu Yuta và mối tình bị nguyền rủa với Rika, đặt nền móng cho cuộc chiến chú thuật Tokyo.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/c/h/chu-thuat-hoi-chien-_-tap-0---bia-1.jpg"
+    },
+    {
+        "name": "Chú Thuật Hồi Chiến (Jujutsu Kaisen) - Tập 1",
+        "author": "Gege Akutami",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 40,
+        "description": "Itadori Yuji nuốt ngón tay phong ấn của Vua nguyền hồn Sukuna để cứu bạn bè, bước chân vào trường Chú thuật chuyên nghiệp Tokyo.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/c/h/chu-thuat-hoi-chien---tap-1---ban-thuong.jpg"
+    },
+    {
+        "name": "Chú Thuật Hồi Chiến (Jujutsu Kaisen) - Tập 15",
+        "author": "Gege Akutami",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 35,
+        "description": "Biến cố Shibuya bùng nổ đỉnh điểm khi Gojo Satoru bị phong ấn trong Ngục Môn Cương và sự tàn phá khủng khiếp của Sukuna.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/c/h/chu_thuat_hoi_chien_bia_tap_15_3.jpg"
+    },
+    {
+        "name": "Spy x Family - Gia Đình Điệp Viên - Tập 1",
+        "author": "Tatsuya Endo",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 42,
+        "description": "Gia đình giả định siêu hài hước: Chồng là điệp viên thượng thặng Twilight, vợ là sát thủ công chúa Gai và con gái nhỏ Anya có siêu năng lực đọc suy nghĩ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/s/p/spy-x-family_bia_tap-1_tb-2025.jpg"
+    },
+    {
+        "name": "Spy x Family - Gia Đình Điệp Viên - Tập 5",
+        "author": "Tatsuya Endo",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 35,
+        "description": "Gia đình Forger đón nhận thêm thành viên mới: Chú chó bự Bond có khả năng nhìn thấy tương lai tham gia chiến dịch cứu thế giới.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/s/p/spy-x-family-tap-5---ban-thuong.jpg"
+    },
+    {
+        "name": "Chainsaw Man - Thợ Săn Quỷ - Tập 1",
+        "author": "Tatsuki Fujimoto",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 38,
+        "description": "Cậu thanh niên nghèo khổ Denji hồi sinh nhờ hòa làm một với quỷ cưa Pochita, gia nhập cơ quan An toàn Công cộng dưới trướng Makima bí ẩn.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/_/c/_chainsaw_man_vol_01_b_a_o_g_c_.jpg"
+    },
+    {
+        "name": "Haikyu!! - Chàng Khổng Lồ Tí Hon - Tập 1",
+        "author": "Haruichi Furudate",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 35,
+        "description": "Hinata Shoyo có chiều cao khiêm tốn nhưng sở hữu sức bật phi thường, kết hợp cùng chuyền hai thiên tài Kageyama đưa đội bóng chuyền Karasuno hồi sinh.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935244892512.jpg"
+    },
+    {
+        "name": "Naruto - Tập 1: Uzumaki Naruto",
+        "author": "Masashi Kishimoto",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 45,
+        "description": "Cậu bé mồ côi mang trong mình phong ấn Cửu Vĩ hồ ly vượt qua định kiến kỳ thị của làng Lá, kiên trì theo đuổi ước mơ trở thành Hokage vĩ đại.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/n/a/naruto---tap-1---tb-2022.jpg"
+    },
+    {
+        "name": "Naruto - Tập 72: Uzumaki Naruto!!",
+        "author": "Masashi Kishimoto",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 40,
+        "description": "Tập cuối cùng khép lại trận chiến định mệnh tại Thung lũng Tận cùng giữa Naruto và Sasuke, giải phóng nhẫn giới khỏi ảo mộng vô tận.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_79217.jpg"
+    },
+    {
+        "name": "Hunter x Hunter - Tập 1: Ngày Lên Đường",
+        "author": "Yoshihiro Togashi",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 35,
+        "description": "Cậu bé Gon Freecss rời Đảo Cá Voi tham gia kỳ thi tuyển thợ săn đầy hiểm nguy để tìm kiếm tung tích người cha bí ẩn Ging Freecss.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/9/7/9786042089456.jpg"
+    },
+    {
+        "name": "Death Note - Tập 1: Chán Chường",
+        "author": "Tsugumi Ohba & Takeshi Obata",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 40,
+        "description": "Học sinh thiên tài Yagami Raito nhặt được cuốn sổ sinh mệnh Death Note của thần chết Ryuk và bắt đầu hành trình thanh trừng tội phạm dưới danh xưng Kira.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/b/i/bia_ao_dn.jpg"
+    },
+    {
+        "name": "Bleach - Sứ Mạng Thần Chết - Tập 1",
+        "author": "Tite Kubo",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 30,
+        "description": "Kurosaki Ichigo có khả năng nhìn thấy linh hồn, bất ngờ tiếp nhận sức mạnh Shinigami từ Kuchiki Rukia để bảo vệ gia đình khỏi quái vật Hollow.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/u/n/untitled-1_46_2.jpg"
+    },
+    {
+        "name": "Attack on Titan (Đại Chiến Titan) - Tập 1",
+        "author": "Hajime Isayama",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 40,
+        "description": "Bức tường thành Maria kiên cố sụp đổ trước Titan Khổng Lồ, châm ngòi cho lời thề tận diệt toàn bộ người khổng lồ của thiếu niên Eren Yeager.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/9/7/9781612620244.jpg"
+    },
+    {
+        "name": "Tokyo Revengers - Tập 1",
+        "author": "Ken Wakui",
+        "category": "Manga - Comic",
+        "price": 35000,
+        "rental_price_per_day": 1100,
+        "stock": 32,
+        "description": "Chàng trai thất bại Takemichi quay ngược thời gian 12 năm về thời cấp hai, dấn thân vào băng đảng Tokyo Manji để thay đổi số phận người bạn gái cũ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/t/r/tr_1_bia1_1.jpg"
+    },
+    {
+        "name": "Học Viện Siêu Anh Hùng (My Hero Academia) - Tập 1",
+        "author": "Kohei Horikoshi",
+        "category": "Manga - Comic",
+        "price": 30000,
+        "rental_price_per_day": 1000,
+        "stock": 35,
+        "description": "Midoriya Izuku không có siêu năng lực nhưng với lòng dũng cảm phi thường đã được All Might truyền trao sức mạnh One For All để bảo vệ hòa bình.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/h/o/hoc-vien-sieu-anh-hung_tap-1_tb-2025.jpg"
+    },
+    {
+        "name": "Thần Đồng Đất Việt - Tập 1: Pháp Sư Gọi Bưởi",
+        "author": "Lê Linh",
+        "category": "Manga - Comic",
+        "price": 25000,
+        "rental_price_per_day": 800,
+        "stock": 45,
+        "description": "Bộ truyện tranh lịch sử huyền thoại của tuổi thơ Việt Nam, kể về sự thông minh mưu trí và tinh thần yêu nước của Trạng Tí cùng nhóm bạn Sửu, Dần, Mẹo.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_78835.jpg"
+    },
+    {
+        "name": "Thần Đồng Đất Việt - Tập 2: Trí Khôn Của Tí",
+        "author": "Lê Linh",
+        "category": "Manga - Comic",
+        "price": 25000,
+        "rental_price_per_day": 800,
+        "stock": 40,
+        "description": "Những pha đối đáp thông minh, phá án tài tình của Trạng Tí làm nức lòng bà con làng Phan và khiến quan lại hà khắc phải nể phục.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_78817.jpg"
+    },
+    {
+        "name": "Sword Art Online - Tập 1: Aincrad",
+        "author": "Reki Kawahara",
+        "category": "Tiểu thuyết",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 30,
+        "description": "Mười ngàn người chơi bị mắc kẹt trong trò chơi thực tế ảo VRMMO tử thần, nơi cái chết trong game đồng nghĩa với cái chết ngoài đời thực.",
+        "image_url": "https://covers.openlibrary.org/b/id/8220584-L.jpg"
+    },
+    {
+        "name": "No Game No Life - Tập 1",
+        "author": "Yuu Kamiya",
+        "category": "Tiểu thuyết",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 25,
+        "description": "Hai anh em thiên tài game thủ Sora và Shiro được triệu hồi tới Disboard, thế giới nơi mọi xung đột từ lãnh thổ đến tính mạng đều được quyết định bằng trò chơi.",
+        "image_url": "https://covers.openlibrary.org/b/id/10841010-L.jpg"
+    },
+    {
+        "name": "Re:Zero - Bắt Đầu Lại Ở Thế Giới Khác - Tập 1",
+        "author": "Tappei Nagatsuki",
+        "category": "Tiểu thuyết",
+        "price": 90000,
+        "rental_price_per_day": 2700,
+        "stock": 28,
+        "description": "Subaru Natsuki bất ngờ bị đưa tới thế giới khác và nhận ra mình sở hữu năng lực duy nhất: 'Trở về từ cõi chết' để cứu vãn những người thân yêu.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/r/e/re-zero_bia-1.jpg"
+    },
+    {
+        "name": "KonoSuba - Tập 1: Chúa Ban Phước Cho Thế Giới Tuyệt Vời Này",
+        "author": "Natsume Akatsuki",
+        "category": "Tiểu thuyết",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 25,
+        "description": "Hành trình phiêu lưu hài hước khó đỡ của chàng trai Kazuma sau khi chết kéo theo nữ thần vô dụng Aqua đi tiêu diệt Ma Vương.",
+        "image_url": "https://covers.openlibrary.org/b/id/9185367-L.jpg"
+    },
+    {
+        "name": "Your Name (Kimi no Na wa)",
+        "author": "Makoto Shinkai",
+        "category": "Tiểu thuyết",
+        "price": 75000,
+        "rental_price_per_day": 2300,
+        "stock": 35,
+        "description": "Tiểu thuyết chuyển thể từ anime lừng danh: Câu chuyện hoán đổi thân xác kỳ diệu giữa Mitsuha ở vùng quê hẻo lánh và Taki giữa lòng Tokyo hoa lệ.",
+        "image_url": "https://covers.openlibrary.org/b/id/10846610-L.jpg"
+    },
+    {
+        "name": "5 Centimet Trên Giây (5 Centimeters per Second)",
+        "author": "Makoto Shinkai",
+        "category": "Tiểu thuyết",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 30,
+        "description": "Bản tình ca đượm buồn về sự chia cách của thời gian và khoảng cách địa lý khiến hai trái tim thuở thiếu thời dần trôi xa nhau như cánh hoa anh đào rơi.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8936049524905.jpg"
+    },
+    {
+        "name": "Homo Deus - Lược Sử Tương Lai",
+        "author": "Yuval Noah Harari",
+        "category": "Khoa học",
+        "price": 195000,
+        "rental_price_per_day": 5900,
+        "stock": 25,
+        "description": "Khám phá tương lai nhân loại khi công nghệ sinh học và trí tuệ nhân tạo trao cho con người quyền năng như thần thánh nhưng đe dọa sự tồn vong của chính loài người.",
+        "image_url": "https://covers.openlibrary.org/b/id/7914168-L.jpg"
+    },
+    {
+        "name": "21 Bài Học Cho Thế Kỷ 21",
+        "author": "Yuval Noah Harari",
+        "category": "Khoa học",
+        "price": 185000,
+        "rental_price_per_day": 5600,
+        "stock": 24,
+        "description": "Nhìn thẳng vào những cuộc khủng hoảng cấp bách nhất hiện nay: tin giả, chiến tranh hạt nhân, biến đổi khí hậu và tương lai việc làm thời đại thuật toán.",
+        "image_url": "https://covers.openlibrary.org/b/id/10108277-L.jpg"
+    },
+    {
+        "name": "Nexus - Lược Sử Của Những Mạng Lưới Thông Tin",
+        "author": "Yuval Noah Harari",
+        "category": "Khoa học",
+        "price": 245000,
+        "rental_price_per_day": 7400,
+        "stock": 20,
+        "description": "Tác phẩm mới nhất của Harari phân tích dòng chảy thông tin từ Thời Đồ Đá đến Trí tuệ Nhân tạo và cách các mạng lưới định hình quyền lực xã hội.",
+        "image_url": "https://covers.openlibrary.org/b/id/14812834-L.jpg"
+    },
+    {
+        "name": "Vũ Trụ (Cosmos)",
+        "author": "Carl Sagan",
+        "category": "Khoa học",
+        "price": 235000,
+        "rental_price_per_day": 7100,
+        "stock": 22,
+        "description": "Hành trình thám hiểm không gian tráng lệ của nhà thiên văn học Carl Sagan kết hợp giữa khoa học vũ trụ, triết học và lịch sử văn minh nhân loại.",
+        "image_url": "https://covers.openlibrary.org/b/id/8283901-L.jpg"
+    },
+    {
+        "name": "Lược Sử Thời Gian",
+        "author": "Stephen Hawking",
+        "category": "Khoa học",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 28,
+        "description": "Kiệt tác vật lý thiên văn giải thích nguồn gốc vũ trụ từ Vụ Nổ Lớn (Big Bang), bản chất của hố đen và mũi tên thời gian theo cách dễ hiểu nhất.",
+        "image_url": "https://covers.openlibrary.org/b/id/10432365-L.jpg"
+    },
+    {
+        "name": "Bản Thiết Kế Vĩ Đại",
+        "author": "Stephen Hawking & Leonard Mlodinow",
+        "category": "Khoa học",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 20,
+        "description": "Giải thích thuyết M và mô hình đa vũ trụ để trả lời câu hỏi vì sao vũ trụ tồn tại mà không cần đến sự can thiệp của một đấng sáng thế siêu nhiên.",
+        "image_url": "https://covers.openlibrary.org/b/id/6565532-L.jpg"
+    },
+    {
+        "name": "Những Câu Hỏi Lớn Dành Cho Nhân Loại",
+        "author": "Stephen Hawking",
+        "category": "Khoa học",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 22,
+        "description": "Cuốn sách cuối cùng của Stephen Hawking tổng kết suy ngẫm về sự sống ngoài Trái Đất, tương lai của du hành không gian và mối đe dọa từ AI.",
+        "image_url": "https://covers.openlibrary.org/b/id/8815165-L.jpg"
+    },
+    {
+        "name": "Gen Vị Kỷ (The Selfish Gene)",
+        "author": "Richard Dawkins",
+        "category": "Khoa học",
+        "price": 195000,
+        "rental_price_per_day": 5900,
+        "stock": 18,
+        "description": "Cách mạng trong sinh học tiến hóa: nhìn nhận sinh vật sống như cỗ máy sinh tồn được gen điều khiển để đảm bảo sự nhân bản của chính chúng.",
+        "image_url": "https://covers.openlibrary.org/b/id/133936-L.jpg"
+    },
+    {
+        "name": "Nguồn Gốc Các Loài",
+        "author": "Charles Darwin",
+        "category": "Khoa học",
+        "price": 210000,
+        "rental_price_per_day": 6300,
+        "stock": 16,
+        "description": "Tác phẩm khoa học mang tính bước ngoặt đặt nền móng cho học thuyết tiến hóa thông qua con đường chọn lọc tự nhiên.",
+        "image_url": "https://covers.openlibrary.org/b/id/7153600-L.jpg"
+    },
+    {
+        "name": "Clean Code - Nghệ Thuật Viết Code Sạch",
+        "author": "Robert C. Martin",
+        "category": "Khoa học",
+        "price": 220000,
+        "rental_price_per_day": 6600,
+        "stock": 30,
+        "description": "Kinh thánh của mọi lập trình viên chuyên nghiệp: Hướng dẫn đặt tên biến, viết hàm đơn giản, tái cấu trúc mã nguồn và viết unit test chuẩn mực.",
+        "image_url": "https://covers.openlibrary.org/b/id/8065615-L.jpg"
+    },
+    {
+        "name": "The Pragmatic Programmer - Lập Trình Viên Thực Dụng",
+        "author": "Andrew Hunt & David Thomas",
+        "category": "Khoa học",
+        "price": 215000,
+        "rental_price_per_day": 6500,
+        "stock": 25,
+        "description": "Tổng hợp những nguyên tắc tư duy nghề nghiệp quý giá giúp kỹ sư phần mềm nâng cao năng suất, viết mã linh hoạt và tránh bẫy kỹ thuật.",
+        "image_url": "https://covers.openlibrary.org/b/id/10143650-L.jpg"
+    },
+    {
+        "name": "Design Patterns - Mẫu Thiết Kế Hướng Đối Tượng",
+        "author": "Erich Gamma et al.",
+        "category": "Khoa học",
+        "price": 230000,
+        "rental_price_per_day": 6900,
+        "stock": 20,
+        "description": "Bộ tứ Gang of Four (GoF) định hình 23 mẫu thiết kế kinh điển giúp giải quyết các bài toán kiến trúc phần mềm hướng đối tượng phổ biến.",
+        "image_url": "https://covers.openlibrary.org/b/id/6601119-L.jpg"
+    },
+    {
+        "name": "Clean Architecture - Kiến Trúc Phần Mềm Sạch",
+        "author": "Robert C. Martin",
+        "category": "Khoa học",
+        "price": 225000,
+        "rental_price_per_day": 6800,
+        "stock": 25,
+        "description": "Nguyên tắc thiết kế hệ thống phần mềm độc lập với framework, cơ sở dữ liệu và giao diện người dùng để dễ dàng bảo trì và mở rộng.",
+        "image_url": "https://covers.openlibrary.org/b/id/8605114-L.jpg"
+    },
+    {
+        "name": "Refactoring - Cải Thiện Thiết Kế Mã Nguồn Hiện Có",
+        "author": "Martin Fowler",
+        "category": "Khoa học",
+        "price": 240000,
+        "rental_price_per_day": 7200,
+        "stock": 18,
+        "description": "Cẩm nang hướng dẫn phương pháp dọn dẹp 'mã bốc mùi' (code smells) một cách an toàn từng bước nhỏ mà không làm thay đổi hành vi bên ngoài.",
+        "image_url": "https://covers.openlibrary.org/b/id/7087623-L.jpg"
+    },
+    {
+        "name": "Trí Tuệ Nhân Tạo Trong Kỷ Nguyên Mới",
+        "author": "Kai-Fu Lee",
+        "category": "Khoa học",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 25,
+        "description": "Chuyên gia AI hàng đầu thế giới phân tích cuộc đua siêu cường công nghệ giữa Mỹ và Trung Quốc cùng tác động sâu rộng của tự động hóa lên đời sống xã hội.",
+        "image_url": "https://covers.openlibrary.org/b/id/92018-L.jpg"
+    },
+    {
+        "name": "Súng, Vi Trùng Và Thép",
+        "author": "Jared Diamond",
+        "category": "Khoa học",
+        "price": 220000,
+        "rental_price_per_day": 6600,
+        "stock": 22,
+        "description": "Tác phẩm đoạt giải Pulitzer chứng minh vị trí địa lý và điều kiện môi trường tự nhiên chứ không phải sự ưu việt về chủng tộc đã định hình số phận các dân tộc.",
+        "image_url": "https://covers.openlibrary.org/b/id/7884018-L.jpg"
+    },
+    {
+        "name": "Sụp Đổ (Collapse)",
+        "author": "Jared Diamond",
+        "category": "Khoa học",
+        "price": 210000,
+        "rental_price_per_day": 6300,
+        "stock": 18,
+        "description": "Nghiên cứu nguyên nhân sụp đổ của các nền văn minh cổ đại như Đảo Phục Sinh, người Maya và bài học đắt giá cho sự phát triển bền vững hôm nay.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/c/o/collapse_sup_do_174-2.jpg"
+    },
+    {
+        "name": "Đại Việt Sử Ký Toàn Thư (Trọn bộ)",
+        "author": "Ngô Sĩ Liên",
+        "category": "Bách khoa toàn thư",
+        "price": 380000,
+        "rental_price_per_day": 11400,
+        "stock": 15,
+        "description": "Bộ quốc sử vĩ đại nhất của dân tộc ghi chép trọn vẹn tiến trình lịch sử nước Việt từ thời Hồng Bàng huyền thoại đến khi vua Lê Gia Tông lên ngôi.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8936040589583.jpg"
+    },
+    {
+        "name": "Việt Nam Sử Lược",
+        "author": "Trần Trọng Kim",
+        "category": "Bách khoa toàn thư",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 24,
+        "description": "Cuốn lịch sử Việt Nam đầu tiên viết bằng chữ quốc ngữ với lối hành văn mạch lạc, súc tích và góc nhìn khoa học hiện đại.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935236428095.jpg"
+    },
+    {
+        "name": "Cộng Hòa (The Republic)",
+        "author": "Plato",
+        "category": "Bách khoa toàn thư",
+        "price": 160000,
+        "rental_price_per_day": 4800,
+        "stock": 18,
+        "description": "Đối thoại triết học vĩ đại của Plato bàn về công lý, trật tự xã hội lý tưởng và hình mẫu nhà nước do những vị vua triết gia thông thái trị vì.",
+        "image_url": "https://covers.openlibrary.org/b/id/14418448-L.jpg"
+    },
+    {
+        "name": "Suy Tưởng (Meditations)",
+        "author": "Marcus Aurelius",
+        "category": "Bách khoa toàn thư",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 25,
+        "description": "Ghi chép riêng tư của vị hoàng đế La Mã kiêm triết gia Khắc Kỷ về sự tự chủ, lòng can đảm và cách giữ tâm trí bình thản trước mọi sóng gió cuộc đời.",
+        "image_url": "https://covers.openlibrary.org/b/id/13202688-L.jpg"
+    },
+    {
+        "name": "Đạo Đức Kinh",
+        "author": "Lão Tử",
+        "category": "Bách khoa toàn thư",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 22,
+        "description": "Tinh hoa triết học Đạo gia phương Đông với tư tưởng Vô vi, sống thuận theo tự nhiên và mềm mại như dòng nước chảy vượt qua muôn vật.",
+        "image_url": "https://covers.openlibrary.org/b/id/662232-L.jpg"
+    },
+    {
+        "name": "Luận Ngữ",
+        "author": "Khổng Tử",
+        "category": "Bách khoa toàn thư",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 20,
+        "description": "Pho sách nền tảng của Nho giáo ghi lại lời dạy của Đức Khổng Tử về Nhân, Nghĩa, Lễ, Trí, Tín và đạo tu thân tề gia trị quốc.",
+        "image_url": "https://covers.openlibrary.org/b/id/727362-L.jpg"
+    },
+    {
+        "name": "Trang Tử Nam Hoa Kinh",
+        "author": "Trang Tử",
+        "category": "Bách khoa toàn thư",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 18,
+        "description": "Tư tưởng triết học phóng khoáng, siêu nhiên của Trang Chu qua ngụ ngôn giấc mộng bướm và con chim Bằng vỗ cánh chín vạn dặm mây.",
+        "image_url": "https://covers.openlibrary.org/b/id/9147609-L.jpg"
+    },
+    {
+        "name": "Thế Giới Của Sophie",
+        "author": "Jostein Gaarder",
+        "category": "Bách khoa toàn thư",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 26,
+        "description": "Tiểu thuyết dẫn dắt cô bé 14 tuổi Sophie Amundsen bước vào lịch sử triết học phương Tây từ thời Hy Lạp cổ đại đến hiện đại một cách sống động.",
+        "image_url": "https://covers.openlibrary.org/b/id/223463-L.jpg"
+    },
+    {
+        "name": "Chính Trị Luận",
+        "author": "Aristotle",
+        "category": "Bách khoa toàn thư",
+        "price": 150000,
+        "rental_price_per_day": 4500,
+        "stock": 16,
+        "description": "Công trình kinh điển của Aristotle về bản chất con người là một 'động vật chính trị' và các mô hình quản trị nhà nước hướng đến thiện ích chung.",
+        "image_url": "https://covers.openlibrary.org/b/id/1277085-L.jpg"
+    },
+    {
+        "name": "Bàn Về Tự Do",
+        "author": "John Stuart Mill",
+        "category": "Bách khoa toàn thư",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 18,
+        "description": "Bản tuyên ngôn triết học bảo vệ quyền tự do tư tưởng, tự do ngôn luận và nguyên tắc ngăn ngừa tổn hại đến người khác.",
+        "image_url": "https://covers.openlibrary.org/b/id/966821-L.jpg"
+    },
+    {
+        "name": "Bách Khoa Toàn Thư Tri Thức Vạn Vật",
+        "author": "DK Publishing",
+        "category": "Bách khoa toàn thư",
+        "price": 350000,
+        "rental_price_per_day": 10500,
+        "stock": 15,
+        "description": "Kho tàng tri thức đồ sộ với hình ảnh đồ họa 3D ấn tượng về không gian, Trái Đất, tự nhiên, cơ thể người, khoa học và lịch sử nhân loại.",
+        "image_url": "https://covers.openlibrary.org/b/id/8758718-L.jpg"
+    },
+    {
+        "name": "Bách Khoa Lịch Sử Thế Giới",
+        "author": "Usborne Publishing",
+        "category": "Bách khoa toàn thư",
+        "price": 290000,
+        "rental_price_per_day": 8700,
+        "stock": 16,
+        "description": "Biên niên sử bằng tranh tái hiện 12.000 năm lịch sử thế giới từ kỷ băng hà, các triều đại cổ đại đến cuộc cách mạng công nghiệp hiện đại.",
+        "image_url": "https://covers.openlibrary.org/b/id/484251-L.jpg"
+    },
+    {
+        "name": "Vũ Trụ Trong Vỏ Hạt Dẻ",
+        "author": "Stephen Hawking",
+        "category": "Khoa học",
+        "price": 135000,
+        "rental_price_per_day": 4100,
+        "stock": 20,
+        "description": "Cuốn sách đưa độc giả đi sâu vào những bí ẩn kỳ diệu của lý thuyết lượng tử, thuyết siêu dây và vũ trụ học màng với minh họa rực rỡ.",
+        "image_url": "https://covers.openlibrary.org/b/id/8673699-L.jpg"
+    },
+    {
+        "name": "Phương Pháp Nghiên Cứu Khoa Học",
+        "author": "Vũ Cao Đàm",
+        "category": "Khoa học",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 22,
+        "description": "Giáo trình căn bản trang bị tư duy logic, kỹ năng xác định giả thuyết nghiên cứu và thu thập xử lý số liệu khoa học chính xác.",
+        "image_url": "https://covers.openlibrary.org/b/id/8715113-L.jpg"
+    },
+    {
+        "name": "Vật Lý Và Triết Học",
+        "author": "Werner Heisenberg",
+        "category": "Khoa học",
+        "price": 125000,
+        "rental_price_per_day": 3800,
+        "stock": 17,
+        "description": "Nhà vật lý đoạt giải Nobel khám phá mối liên hệ sâu sắc giữa cơ học lượng tử, nguyên lý bất định và nhận thức luận triết học hiện đại.",
+        "image_url": "https://covers.openlibrary.org/b/id/10206873-L.jpg"
+    },
+    {
+        "name": "Giai Thoại Các Nhà Toán Học",
+        "author": "Nguyễn Cảnh Toàn",
+        "category": "Khoa học",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 20,
+        "description": "Những câu chuyện ly kỳ, hóm hỉnh về cuộc đời và sự nghiệp của các bộ óc toán học vĩ đại như Pythagoras, Archimedes, Gauss, Euler.",
+        "image_url": "https://covers.openlibrary.org/b/id/681980-L.jpg"
+    },
+    {
+        "name": "Khoa Học Về Sự Sống",
+        "author": "NXB Thế Giới",
+        "category": "Khoa học",
+        "price": 175000,
+        "rental_price_per_day": 5300,
+        "stock": 18,
+        "description": "Toàn cảnh sinh học hiện đại từ cấu trúc ADN, hệ miễn dịch đến sự cộng sinh kỳ diệu giữa các loài trong hệ sinh thái địa cầu.",
+        "image_url": "https://covers.openlibrary.org/b/id/14049171-L.jpg"
+    },
+    {
+        "name": "Lập Trình Hướng Đối Tượng Java",
+        "author": "Nguyễn Văn Ất",
+        "category": "Khoa học",
+        "price": 130000,
+        "rental_price_per_day": 3900,
+        "stock": 22,
+        "description": "Tài liệu giảng dạy tiêu chuẩn về 4 trụ cột hướng đối tượng: Đóng gói, Kế thừa, Đa hình và Trừu tượng hóa trên nền ngôn ngữ Java.",
+        "image_url": "https://covers.openlibrary.org/b/id/149216-L.jpg"
+    },
+    {
+        "name": "Chuyện Con Mèo Dạy Hải Âu Bay",
+        "author": "Luis Sepúlveda",
+        "category": "Văn học",
+        "price": 69000,
+        "rental_price_per_day": 2100,
+        "stock": 35,
+        "description": "Câu chuyện ấm áp về chú mèo mun mập ú Zorba giữ trọn lời hứa bảo vệ quả trứng hải âu, nuôi nấng và dạy cô bé hải âu con tập bay.",
+        "image_url": "https://covers.openlibrary.org/b/id/277600-L.jpg"
+    },
+    {
+        "name": "Chuyện Con Chó Tên Là Trung Thành",
+        "author": "Luis Sepúlveda",
+        "category": "Văn học",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 28,
+        "description": "Bản tình ca về lòng trung thành bất diệt của chú chó Afkhen đối với cậu chủ nhỏ người da đỏ Mapuche giữa thiên nhiên hoang dã.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_190512.jpg"
+    },
+    {
+        "name": "Chuyện Con Ốc Sên Chậm Chạp",
+        "author": "Luis Sepúlveda",
+        "category": "Văn học",
+        "price": 58000,
+        "rental_price_per_day": 1700,
+        "stock": 25,
+        "description": "Hành trình đi tìm câu trả lời cho lý do vì sao loài ốc sên lại chậm chạp và ý nghĩa của việc kiên định bước trên con đường riêng.",
+        "image_url": "https://covers.openlibrary.org/b/id/10162243-L.jpg"
+    },
+    {
+        "name": "Charlie Và Nhà Máy Sôcôla",
+        "author": "Roald Dahl",
+        "category": "Văn học",
+        "price": 85000,
+        "rental_price_per_day": 2600,
+        "stock": 32,
+        "description": "Chuyến phiêu lưu kỳ thú của cậu bé nghèo Charlie Bucket may mắn giành được tấm vé vàng bước vào nhà máy kẹo kỳ diệu của ngài Willy Wonka.",
+        "image_url": "https://covers.openlibrary.org/b/id/12459564-L.jpg"
+    },
+    {
+        "name": "Matilda",
+        "author": "Roald Dahl",
+        "category": "Văn học",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 28,
+        "description": "Cô bé thiên tài Matilda yêu sách và sở hữu siêu năng lực đặc biệt, dũng cảm đứng lên chống lại bà hiệu trưởng hung ác Trunchbull để bảo vệ cô giáo Honey.",
+        "image_url": "https://covers.openlibrary.org/b/id/12889769-L.jpg"
+    },
+    {
+        "name": "Cô Bé Bán Diêm & Truyện Cổ Andersen",
+        "author": "Hans Christian Andersen",
+        "category": "Văn học",
+        "price": 88000,
+        "rental_price_per_day": 2600,
+        "stock": 30,
+        "description": "Tuyển tập những câu chuyện cổ tích thấm đẫm tình yêu thương và lòng trắc ẩn của Andersen: Chú vịt con xấu xí, Nàng tiên cá, Bộ quần áo mới của hoàng đế.",
+        "image_url": "https://covers.openlibrary.org/b/id/320591-L.jpg"
+    },
+    {
+        "name": "Truyện Cổ Grimm Toàn Tập",
+        "author": "Anh em Grimm",
+        "category": "Văn học",
+        "price": 165000,
+        "rental_price_per_day": 5000,
+        "stock": 25,
+        "description": "Kho tàng truyện cổ dân gian Đức với Bạch Tuyết và bảy chú lùn, Cô bé Lọ Lem, Cô bé quàng khăn đỏ nuôi dưỡng tâm hồn trẻ thơ qua nhiều thế hệ.",
+        "image_url": "https://covers.openlibrary.org/b/id/7895815-L.jpg"
+    },
+    {
+        "name": "Nghìn Lẻ Một Đêm (Trọn bộ)",
+        "author": "Antoine Galland biên soạn",
+        "category": "Văn học",
+        "price": 220000,
+        "rental_price_per_day": 6600,
+        "stock": 20,
+        "description": "Thế giới phương Đông huyền bí qua những câu chuyện kể mê đắm của nàng Scheherazade: Aladdin và cây đèn thần, Ali Baba và bốn mươi tên cướp.",
+        "image_url": "https://covers.openlibrary.org/b/id/1049907-L.jpg"
+    },
+    {
+        "name": "Alice Ở Xứ Sở Thần Tiên",
+        "author": "Lewis Carroll",
+        "category": "Văn học",
+        "price": 78000,
+        "rental_price_per_day": 2300,
+        "stock": 26,
+        "description": "Cô bé Alice chui qua hang thỏ bước vào một thế giới kỳ lạ với chú Mèo Cheshire biết cười, bữa tiệc trà của Thợ Làm Mũ Điên và Nữ hoàng Cơ độc tài.",
+        "image_url": "https://covers.openlibrary.org/b/id/10527843-L.jpg"
+    },
+    {
+        "name": "Gulliver Du Ký",
+        "author": "Jonathan Swift",
+        "category": "Văn học",
+        "price": 82000,
+        "rental_price_per_day": 2500,
+        "stock": 22,
+        "description": "Bản châm biếm kinh điển qua chuyến hải trình của chàng thủy thủ Lemuel Gulliver đến xứ sở người tí hon Lilliput và xứ sở người khổng lồ Brobdingnag.",
+        "image_url": "https://covers.openlibrary.org/b/id/12717083-L.jpg"
+    },
+    {
+        "name": "Peter Pan",
+        "author": "J.M. Barrie",
+        "category": "Văn học",
+        "price": 75000,
+        "rental_price_per_day": 2300,
+        "stock": 25,
+        "description": "Cậu bé không bao giờ lớn Peter Pan đưa Wendy và các em bay tới hòn đảo Neverland đối đầu với thuyền trưởng Hook khét tiếng.",
+        "image_url": "https://covers.openlibrary.org/b/id/8237052-L.jpg"
+    },
+    {
+        "name": "Pippi Tất Dài",
+        "author": "Astrid Lindgren",
+        "category": "Văn học",
+        "price": 89000,
+        "rental_price_per_day": 2700,
+        "stock": 24,
+        "description": "Cô bé tóc đỏ có bím tóc nằm ngang Pippi có sức mạnh nâng bổng một con ngựa, sống tự lập đầy vui nhộn tại biệt thự Bát Nháo.",
+        "image_url": "https://covers.openlibrary.org/b/id/11452342-L.jpg"
+    },
+    {
+        "name": "Khu Vườn Bí Mật",
+        "author": "Frances Hodgson Burnett",
+        "category": "Văn học",
+        "price": 95000,
+        "rental_price_per_day": 2900,
+        "stock": 22,
+        "description": "Khu vườn bị lãng quên được hồi sinh nhờ bàn tay cô bé Mary Lennox, chữa lành tâm hồn tật nguyền của Colin và đem lại sự sống cho tòa trang viên.",
+        "image_url": "https://covers.openlibrary.org/b/id/12622062-L.jpg"
+    },
+    {
+        "name": "Công Chúa Nhỏ",
+        "author": "Frances Hodgson Burnett",
+        "category": "Văn học",
+        "price": 92000,
+        "rental_price_per_day": 2800,
+        "stock": 20,
+        "description": "Lòng tốt, trí tưởng tượng phong phú và khí chất vương giả của cô bé Sara Crewe vẫn tỏa sáng rạng ngời dù phải chịu cảnh bần hàn đày ải.",
+        "image_url": "https://covers.openlibrary.org/b/id/2328315-L.jpg"
+    },
+    {
+        "name": "Bambi - Một Cuộc Sống Trong Rừng",
+        "author": "Felix Salten",
+        "category": "Văn học",
+        "price": 70000,
+        "rental_price_per_day": 2100,
+        "stock": 25,
+        "description": "Hành trình khôn lớn của chú hươu con Bambi giữa thiên nhiên hoang sơ, học cách sinh tồn và trở thành vị vua trầm lặng của khu rừng già.",
+        "image_url": "https://covers.openlibrary.org/b/id/7153939-L.jpg"
+    },
+    {
+        "name": "Chiếc Lược Ngà",
+        "author": "Nguyễn Quang Sáng",
+        "category": "Văn học",
+        "price": 45000,
+        "rental_price_per_day": 1400,
+        "stock": 30,
+        "description": "Khúc ca bi tráng về tình cha con thiêng liêng của anh Sáu và bé Thu trong kháng chiến, nơi chiếc lược ngà trở thành kỷ vật bất tử.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_64395.jpg"
+    },
+    {
+        "name": "Góc Sân Và Khoảng Trời",
+        "author": "Trần Đăng Khoa",
+        "category": "Văn học",
+        "price": 65000,
+        "rental_price_per_day": 2000,
+        "stock": 28,
+        "description": "Tập thơ hồn nhiên gắn liền với tuổi thơ nhiều thế hệ độc giả Việt Nam của thần đồng thơ ca Trần Đăng Khoa nơi làng quê Bắc Bộ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935236434539.jpg"
+    },
+    {
+        "name": "Totto-chan: Cô Bé Bên Cửa Sổ",
+        "author": "Kurotayanagi Tetsuko",
+        "category": "Tiểu thuyết",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 35,
+        "description": "Ngôi trường Tomoe tiểu học làm từ những toa xe điện cũ kỹ của thầy hiệu trưởng Kobayashi Sosaku đã biến cô bé hiếu động Totto-chan thành người tử tế.",
+        "image_url": "https://covers.openlibrary.org/b/id/1043590-L.jpg"
+    },
+    {
+        "name": "Yêu Thương Con Đúng Cách",
+        "author": "Adele Faber & Elaine Mazlish",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 110000,
+        "rental_price_per_day": 3300,
+        "stock": 25,
+        "description": "Nói sao cho trẻ chịu nghe và nghe sao cho trẻ chịu nói: cẩm nang đối thoại thấu cảm giúp hóa giải xung đột giữa cha mẹ và con cái.",
+        "image_url": "https://covers.openlibrary.org/b/id/237165-L.jpg"
+    },
+    {
+        "name": "Nuôi Con Không Phải Là Cuộc Chiến",
+        "author": "Hachun Lyonnet & Hương Đỗ",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 145000,
+        "rental_price_per_day": 4400,
+        "stock": 30,
+        "description": "Phương pháp rèn nếp sinh hoạt EASY, tự ngủ và ăn dặm tự chỉ huy (BLW) khoa học giúp mẹ nhàn tênh, con phát triển khỏe mạnh tự lập.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_195509_1_19074.jpg"
+    },
+    {
+        "name": "Cha Mẹ Nhật Dạy Con Tự Lập",
+        "author": "Sugahara Sugako",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 98000,
+        "rental_price_per_day": 2900,
+        "stock": 26,
+        "description": "Bài học giáo dục gia đình Nhật Bản giúp con hình thành tính kỷ luật, tự giác làm việc nhà và biết chịu trách nhiệm về hành vi của mình.",
+        "image_url": "https://covers.openlibrary.org/b/id/157594-L.jpg"
+    },
+    {
+        "name": "Vô Cùng Tàn Nhẫn, Vô Cùng Yêu Thương",
+        "author": "Sara Imas",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 138000,
+        "rental_price_per_day": 4100,
+        "stock": 32,
+        "description": "Triết lý nuôi dạy con xuất sắc của người mẹ Do Thái gốc Hoa: từ bỏ sự bao bọc mù quáng để rèn luyện cho con bản lĩnh tự lập và ý thức sinh tồn.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_234132_1.jpg"
+    },
+    {
+        "name": "Mẹ Do Thái Dạy Con Làm Giàu",
+        "author": "Sara Imas",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 128000,
+        "rental_price_per_day": 3800,
+        "stock": 28,
+        "description": "Giáo dục tư duy tài chính từ thuở nhỏ: dạy con cách quý trọng sức lao động, quản lý tiền tiêu vặt và khơi dậy năng lực kinh doanh từ sớm.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/i/m/image_80359.jpg"
+    },
+    {
+        "name": "Phương Pháp Giáo Dục Con Của Người Do Thái",
+        "author": "Trần Hân",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 105000,
+        "rental_price_per_day": 3200,
+        "stock": 25,
+        "description": "Đúc kết tinh hoa giáo dục trí tuệ của dân tộc thông minh nhất thế giới: kích thích trí tò mò, tư duy phản biện và tinh thần ham học hỏi.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8936067605211.jpg"
+    },
+    {
+        "name": "Cha Mẹ Vô Điều Kiện",
+        "author": "Alfie Kohn",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 130000,
+        "rental_price_per_day": 3900,
+        "stock": 22,
+        "description": "Chuyển đổi từ phương pháp giáo dục khen - phạt có điều kiện sang tình yêu thương chấp nhận con vô điều kiện để con phát triển lành mạnh.",
+        "image_url": "https://covers.openlibrary.org/b/id/479078-L.jpg"
+    },
+    {
+        "name": "Để Con Được Tự Do",
+        "author": "Maria Montessori",
+        "category": "Tâm lý - Kỹ năng sống",
+        "price": 115000,
+        "rental_price_per_day": 3500,
+        "stock": 20,
+        "description": "Nguyên lý cốt lõi của phương pháp Montessori: Tôn trọng nhịp độ phát triển tự nhiên của trẻ và tạo dựng môi trường tự do khám phá.",
+        "image_url": "https://covers.openlibrary.org/b/id/6868885-L.jpg"
+    },
+    {
+        "name": "Muôn Kiếp Nhân Sinh (Tập 1)",
+        "author": "Nguyên Phong",
+        "category": "Bách khoa toàn thư",
+        "price": 168000,
+        "rental_price_per_day": 5000,
+        "stock": 35,
+        "description": "Bức tranh toàn cảnh về quy luật Nhân Quả và Luân Hồi xuyên suốt từ nền văn minh Atlantis cổ đại qua Ai Cập đến hiện đại của tỷ phú Thomas.",
+        "image_url": "https://cdn1.fahasa.com/media/wysiwyg/Thang-05-2021/muonkiepnhansinh_resize_1080x1080_2.jpg"
+    },
+    {
+        "name": "Muôn Kiếp Nhân Sinh (Tập 2)",
+        "author": "Nguyên Phong",
+        "category": "Bách khoa toàn thư",
+        "price": 178000,
+        "rental_price_per_day": 5300,
+        "stock": 30,
+        "description": "Khám phá thế giới vô hình và hành trình thức tỉnh tâm linh trước các cuộc khủng hoảng biến động lớn của nhân loại.",
+        "image_url": "https://firstnews.vn/upload/products/original/-1728010196.jpg"
+    },
+    {
+        "name": "Muôn Kiếp Nhân Sinh (Tập 3)",
+        "author": "Nguyên Phong",
+        "category": "Bách khoa toàn thư",
+        "price": 188000,
+        "rental_price_per_day": 5600,
+        "stock": 28,
+        "description": "Phần kết của bộ sách tâm linh hiện tượng, cảnh báo sự hủy diệt của lòng tham và kêu gọi chuyển hóa tâm thức bằng tình yêu thương và sự bao dung.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/b/i/bia1_muonkiepnhansinh3-01.jpg"
+    },
+    {
+        "name": "Hành Trình Về Phương Đông",
+        "author": "Baird T. Spalding & Nguyên Phong",
+        "category": "Bách khoa toàn thư",
+        "price": 118000,
+        "rental_price_per_day": 3500,
+        "stock": 35,
+        "description": "Chuyến thám hiểm huyền bí của phái đoàn khoa học Hoàng gia Anh tại dãy Himalaya khám phá minh triết tâm linh cổ xưa của Ấn Độ.",
+        "image_url": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935086847428.jpg"
+    }
+]

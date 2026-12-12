@@ -1,0 +1,13 @@
+node_modules
+vendor
+.env
+.env.*
+.git
+.github
+*.log
+storage/logs/*.log
+storage/framework/sessions/*
+storage/framework/views/*
+storage/framework/cache/*
+public/storage
+public/hot

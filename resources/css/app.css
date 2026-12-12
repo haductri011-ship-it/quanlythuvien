@@ -1,0 +1,938 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none !important;
+}
+
+/* Ẩn thanh cuộn nhưng vẫn cho phép cuộn */
+.scrollbar-none::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+.scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* ==========================================================================
+   Hiệu ứng loang màu Ombre / Gradient Fade chuyển Dark / Light Mode (0.4s)
+   - Chuyển sang nền Sáng (Ban ngày): Loang từ góc trên-phải xuống góc dưới-trái (225deg)
+   - Chuyển sang nền Tối (Ban đêm): Loang từ góc dưới-trái lên góc trên-phải (45deg)
+   - Không dùng khung trượt đè lên, chuyển màu mượt mà, tránh nhảy layout
+   ========================================================================== */
+
+html.theme-transition-to-dark::view-transition-group(root),
+html.theme-transition-to-light::view-transition-group(root) {
+    animation-duration: 0.4s;
+    animation-timing-function: ease-in-out;
+    overflow: hidden;
+}
+
+html.theme-transition-to-dark::view-transition-old(root),
+html.theme-transition-to-dark::view-transition-new(root),
+html.theme-transition-to-light::view-transition-old(root),
+html.theme-transition-to-light::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+    height: 100%;
+    overflow: hidden;
+    transform: none !important;
+}
+
+/* Chuyển sang nền Tối (Ban đêm): Loang từ góc dưới bên trái lên góc trên bên phải (45deg) */
+html.theme-transition-to-dark::view-transition-old(root) {
+    z-index: 1;
+}
+html.theme-transition-to-dark::view-transition-new(root) {
+    z-index: 99999;
+    -webkit-mask-image: linear-gradient(45deg, #000 0%, #000 35%, transparent 65%, transparent 100%);
+    mask-image: linear-gradient(45deg, #000 0%, #000 35%, transparent 65%, transparent 100%);
+    -webkit-mask-size: 300vw 300vh;
+    mask-size: 300vw 300vh;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    animation: ombreDiagonalBottomLeftToTopRight 0.4s ease-in-out forwards;
+}
+
+/* Chuyển sang nền Sáng (Ban ngày): Loang từ góc trên bên phải xuống góc dưới bên trái (225deg) */
+html.theme-transition-to-light::view-transition-old(root) {
+    z-index: 1;
+}
+html.theme-transition-to-light::view-transition-new(root) {
+    z-index: 99999;
+    -webkit-mask-image: linear-gradient(225deg, #000 0%, #000 35%, transparent 65%, transparent 100%);
+    mask-image: linear-gradient(225deg, #000 0%, #000 35%, transparent 65%, transparent 100%);
+    -webkit-mask-size: 300vw 300vh;
+    mask-size: 300vw 300vh;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    animation: ombreDiagonalTopRightToBottomLeft 0.4s ease-in-out forwards;
+}
+
+@keyframes ombreDiagonalBottomLeftToTopRight {
+    0% {
+        -webkit-mask-position: -200vw 0vh;
+        mask-position: -200vw 0vh;
+    }
+    100% {
+        -webkit-mask-position: 0vw -200vh;
+        mask-position: 0vw -200vh;
+    }
+}
+
+@keyframes ombreDiagonalTopRightToBottomLeft {
+    0% {
+        -webkit-mask-position: 0vw -200vh;
+        mask-position: 0vw -200vh;
+    }
+    100% {
+        -webkit-mask-position: -200vw 0vh;
+        mask-position: -200vw 0vh;
+    }
+}
+
+/* Tạm khóa các transition con trong suốt 0.4s chuyển theme để snapshot ổn định, không nhảy layout */
+html.theme-transition-to-dark *,
+html.theme-transition-to-light *,
+html.theme-transition-to-dark *::before,
+html.theme-transition-to-light *::before,
+html.theme-transition-to-dark *::after,
+html.theme-transition-to-light *::after {
+    transition: none !important;
+}
+
+/* ==========================================================================
+   1. Page Transitions & Auth Animations (Đăng xuất / Đăng nhập / Chuyển trang)
+   - Hiệu ứng Fade In (opacity 0 -> 1) kết hợp trượt nhẹ từ dưới lên (translateY(10px) -> 0)
+   - Hiệu ứng Đăng xuất thu nhỏ 95% và mờ dần trong 300ms
+   - Hiệu ứng Trang Khách phóng to nhẹ từ 95% lên 100% kèm Fade-in
+   - Hiệu ứng Form Login trượt từ dưới lên và phóng nhẹ ra (translate-y-4 scale-95 -> translate-y-0 scale-100 trong 250ms)
+   ========================================================================== */
+@keyframes pageFadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    100% {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.page-transition-content,
+main.page-transition-content {
+    animation: pageFadeInUp 0.48s cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page-transition-content,
+    main.page-transition-content {
+        animation: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+    }
+}
+
+/* 1.1. Hiệu ứng khi Đăng xuất (Logout Scale & Fade Animation - 300ms) */
+@keyframes logoutScaleFade {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+}
+
+body.page-exit-logout,
+.page-exit-logout {
+    animation: logoutScaleFade 300ms cubic-bezier(0.4, 0, 0.2, 1) forwards !important;
+    pointer-events: none !important;
+}
+
+/* 1.2. Hiệu ứng khi trang Khách tải xong sau khi đăng xuất (Zoom-In & Fade-In) */
+@keyframes guestZoomInFadeIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+html.guest-page-zoom-in body {
+    animation: guestZoomInFadeIn 350ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* 1.3. Hiệu ứng chạy trang Đăng nhập / Đăng ký từ dưới lên mượt mà (Auth Page & Card Slide-Up) */
+@keyframes authPageSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    100% {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes authCardEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(28px) scale(0.98);
+    }
+    100% {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.auth-page-slide-up {
+    animation: authPageSlideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: transform, opacity;
+}
+
+.auth-card-slide-up {
+    animation: authCardEntrance 0.58s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both;
+    will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .auth-page-slide-up,
+    .auth-card-slide-up {
+        animation: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+    }
+}
+
+@keyframes authFormSlideUpZoom {
+    0% {
+        opacity: 0;
+        transform: translateY(1rem) scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.auth-form-entrance {
+    animation: authFormSlideUpZoom 250ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    will-change: transform, opacity;
+}
+
+@keyframes authLogoFade {
+    0% {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.auth-logo-entrance {
+    animation: authLogoFade 250ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+
+/* ==========================================================================
+   2. Thẻ sách / Danh sách sản phẩm (Book Cards)
+   - Hiệu ứng xuất hiện lần lượt (stagger animation) khi load trang
+   - Rê chuột (hover): Nhấc nhẹ lên (translateY(-5px)), đổi shadow nổi bật hơn
+   - Zoom nhẹ ảnh bìa (scale(1.03)) trong 0.25s ease
+   ========================================================================== */
+@keyframes bookCardEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.book-card,
+.dashboard-book-card,
+.favorite-book-card {
+    cursor: pointer;
+    opacity: 0;
+    animation: bookCardEntrance 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    will-change: transform, box-shadow;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
+}
+
+.book-card:hover,
+.dashboard-book-card:hover,
+.favorite-book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px -4px rgba(0, 0, 0, 0.08), 0 4px 8px -4px rgba(0, 0, 0, 0.04);
+}
+
+.dark .book-card,
+.dark .dashboard-book-card,
+.dark .favorite-book-card {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+.dark .book-card:hover,
+.dark .dashboard-book-card:hover,
+.dark .favorite-book-card:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.6), 0 0 20px rgba(148, 163, 184, 0.12);
+    border-color: rgba(148, 163, 184, 0.4);
+}
+
+/* Zoom nhẹ ảnh bìa (scale(1.03)) trong 0.25s ease */
+.book-card .book-cover-img {
+    transition: transform 0.25s ease;
+    will-change: transform;
+}
+
+.book-card:hover .book-cover-img {
+    transform: scale(1.03);
+}
+
+/* ==========================================================================
+   3. Nút bấm: Hiệu ứng bấm nén nhẹ (scale(0.98)) cho tất cả nút bấm
+   ========================================================================== */
+button,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.btn {
+    transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+                background-color 0.15s ease,
+                border-color 0.15s ease,
+                color 0.15s ease;
+}
+
+button:not(:disabled):active,
+[role="button"]:not(:disabled):active,
+input[type="button"]:not(:disabled):active,
+input[type="submit"]:not(:disabled):active,
+input[type="reset"]:not(:disabled):active,
+.btn:not(:disabled):active {
+    transform: scale(0.98) !important;
+}
+
+/* ==========================================================================
+   4. Hiệu ứng Lan tỏa (Ripple Transition) cho Icon Giỏ hàng & Nút bấm
+   ========================================================================== */
+.cart-ripple-wave {
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    animation: cartRippleAnim 0.65s cubic-bezier(0.1, 0.8, 0.2, 1);
+    background: radial-gradient(circle, rgba(245, 158, 11, 0.45) 0%, rgba(245, 158, 11, 0.2) 50%, transparent 80%);
+    pointer-events: none;
+    z-index: 20;
+}
+
+@keyframes cartRippleAnim {
+    0% {
+        transform: scale(0);
+        opacity: 0.9;
+    }
+    100% {
+        transform: scale(3.8);
+        opacity: 0;
+    }
+}
+
+/* ==========================================================================
+   5. Hiệu ứng Fly-to-Cart Animation & Cart Impact Bounce
+   - Phần tử bay: .cart-flyer-element
+   - Nút giỏ hàng nảy khi va chạm: .cart-bounce-impact
+   - Badge số lượng nảy khi va chạm: .cart-badge-bounce
+   - Vòng hào quang phát sáng tại điểm chạm: .cart-impact-halo
+   ========================================================================== */
+.cart-flyer-element,
+.cart-flying-card {
+    position: fixed !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    z-index: 999999 !important;
+    will-change: transform, opacity !important;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+@keyframes cartBounceImpact {
+    0% {
+        transform: scale(1);
+    }
+    30% {
+        transform: scale(1.28);
+    }
+    55% {
+        transform: scale(0.92);
+    }
+    75% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.cart-bounce-impact {
+    animation: cartBounceImpact 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards !important;
+}
+
+@keyframes cartBadgeBounce {
+    0% {
+        transform: scale(1);
+    }
+    35% {
+        transform: scale(1.5) rotate(-8deg);
+        box-shadow: 0 0 14px rgba(245, 158, 11, 0.9);
+    }
+    65% {
+        transform: scale(0.9) rotate(4deg);
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.cart-badge-bounce {
+    animation: cartBadgeBounce 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards !important;
+}
+
+@keyframes cartImpactHaloAnim {
+    0% {
+        transform: scale(0.6);
+        opacity: 0.9;
+    }
+    100% {
+        transform: scale(2.2);
+        opacity: 0;
+    }
+}
+
+.cart-impact-halo {
+    position: absolute;
+    inset: -6px;
+    border-radius: 9999px;
+    border: 2px solid rgba(245, 158, 11, 0.8);
+    background: radial-gradient(circle, rgba(245, 158, 11, 0.4) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 30;
+    animation: cartImpactHaloAnim 0.45s ease-out forwards;
+}
+
+/* ==========================================================================
+   6. Content Slide-Up & Fade-In Animation (Danh sách sách / Bảng dữ liệu)
+   - Hiệu ứng trượt nhẹ từ dưới lên (translateY(20px) -> 0) kèm mờ hiện dần (opacity: 0 -> 1)
+   - Áp dụng khi tải trang, lọc thể loại, sắp xếp hoặc đổi chế độ xem
+   ========================================================================== */
+@keyframes contentSlideUpFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up,
+.animate-slide-up-fade {
+    animation: contentSlideUpFadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: opacity, transform;
+}
+
+/* ==========================================================================
+   7. Global Focus Reset: Xóa hoàn toàn viền nét đứt / viền vàng (Focus Ring / Outline)
+   khi bấm ở các nút bấm, ô checkbox, inputs, selects trên toàn bộ trang web
+   ========================================================================== */
+*:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+*:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    -webkit-tap-highlight-color: transparent !important;
+}
+
+/* Triệt tiêu triệt để ring shadow của Tailwind trên ô checkbox và radio khi focus */
+input[type="checkbox"]:focus,
+input[type="checkbox"]:focus-visible,
+input[type="radio"]:focus,
+input[type="radio"]:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    --tw-ring-shadow: 0 0 #0000 !important;
+    --tw-ring-offset-shadow: 0 0 #0000 !important;
+    --tw-ring-color: transparent !important;
+    --tw-ring-offset-width: 0px !important;
+}
+
+/* ==========================================================================
+   8. Book Checkbox: Ô Checkbox chọn sách chuẩn High Contrast Vàng/Cam (Amber)
+   - Khi chưa chọn (Unchecked): Viền tối gọn gàng (border-slate-600 bg-slate-800/60)
+   - Khi hover: Đổi viền sang vàng cam nhẹ (border-amber-400)
+   - Khi bấm tick / click: Hiệu ứng nảy nhẹ (active:scale-95)
+   - Khi đã chọn (Checked): Nền Vàng Cam rực rỡ (#f59e0b) kèm dấu tick trắng tinh tương phản cao
+   - Diệt triệt để mọi Focus Ring / Outline bám dính sau khi click
+   ========================================================================== */
+.book-checkbox,
+input[type="checkbox"].book-checkbox {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    width: 1.125rem !important; /* 18px */
+    height: 1.125rem !important;
+    border-radius: 0.375rem !important; /* rounded-md */
+    border: 1.5px solid #64748b !important; /* slate-500 */
+    background-color: rgba(30, 41, 59, 0.6) !important; /* slate-800/60 */
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    position: relative !important;
+    outline: none !important;
+    box-shadow: none !important;
+    transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    will-change: transform, background-color, border-color !important;
+}
+
+:root:not(.dark) .book-checkbox,
+:root:not(.dark) input[type="checkbox"].book-checkbox {
+    border-color: #94a3b8 !important; /* slate-400 */
+    background-color: #ffffff !important;
+}
+
+.book-checkbox:hover,
+input[type="checkbox"].book-checkbox:hover {
+    border-color: #fbbf24 !important; /* amber-400 */
+    box-shadow: 0 0 6px rgba(245, 158, 11, 0.25) !important;
+}
+
+.book-checkbox:active,
+input[type="checkbox"].book-checkbox:active {
+    transform: scale(0.92) !important;
+}
+
+.book-checkbox:checked,
+input[type="checkbox"].book-checkbox:checked {
+    background-color: #f59e0b !important; /* Amber-500 */
+    border-color: #f59e0b !important;
+    background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e") !important;
+    background-size: 100% 100% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.35) !important;
+}
+
+.book-checkbox:focus,
+.book-checkbox:focus-visible,
+input[type="checkbox"].book-checkbox:focus,
+input[type="checkbox"].book-checkbox:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    --tw-ring-shadow: 0 0 #0000 !important;
+    --tw-ring-offset-shadow: 0 0 #0000 !important;
+}
+
+/* ==========================================================================
+   CSS Cleanup & Protection: Triệt tiêu Backdrop & Màn hình đen khi ẩn Modal
+   ========================================================================== */
+[style*="display: none"] .fixed.inset-0,
+[style*="display: none"] [role="dialog"],
+[style*="display: none"] [aria-modal="true"],
+[aria-hidden="true"] .fixed.inset-0,
+[hidden] .fixed.inset-0,
+[hidden] [role="dialog"],
+[hidden] [aria-modal="true"] {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+/* Đảm bảo khi body không có class overflow-hidden thì thanh cuộn luôn hoạt động bình thường */
+html:not(.overflow-hidden),
+body:not(.overflow-hidden) {
+    overflow-y: auto !important;
+}
+
+/* ==========================================================================
+   Hiệu ứng xóa sản phẩm mượt mà (Cart Item Removal Animation)
+   - Thu hẹp chiều cao, mờ dần và trượt sang trái nhẹ nhàng trong 300ms
+   - Giúp các sản phẩm bên dưới trượt lên mượt mà không bị giật layout
+   ========================================================================== */
+.cart-item-removing {
+    opacity: 0 !important;
+    transform: scale(0.95) translateX(-1rem) !important;
+    max-height: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    border-color: transparent !important;
+    pointer-events: none !important;
+    overflow: hidden !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* ==========================================================================
+   Hiệu ứng chuyển cảnh trang chi tiết sách (Book Detail Slide-In & Fade Animation)
+   - Trượt nhẹ từ dưới lên (translateY(16px) -> 0) kèm mờ hiện dần trong 0.35s
+   ========================================================================== */
+@keyframes bookDetailSlideInFade {
+    0% {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.book-detail-animated {
+    animation: bookDetailSlideInFade 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .book-detail-animated {
+        animation: none !important;
+    }
+}
+
+/* ==========================================================================
+   Hiệu ứng Dải Thẻ Sách Lướt Trôi Hàng Ngang Đơn (Single-Row Floating Book Cards Marquee)
+   - Bố cục: 1 hàng ngang duy nhất, khoảng cách (gap) cố định 24px, tuyệt đối không đè chồng
+   - Quỹ đạo & Tốc độ: Trôi cực kỳ chậm rãi 40s (35s - 45s) từ mép phải sang, mờ dần sát khối chữ
+   - Tương tác Hover: KHÔNG đứng yên (không paused), tiếp tục rà siêu êm (0.18x qua Web Animation API)
+   - Nền chiều sâu: Ánh sáng Aurora chuyển động thở êm dịu, không viền khung hay vết chấm thừa
+   ========================================================================== */
+
+.book-marquee-container {
+    mask-image: linear-gradient(to right,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 0.02) 15px,
+        rgba(0, 0, 0, 0.08) 32px,
+        rgba(0, 0, 0, 0.22) 50px,
+        rgba(0, 0, 0, 0.45) 70px,
+        rgba(0, 0, 0, 0.72) 90px,
+        rgba(0, 0, 0, 0.92) 110px,
+        rgba(0, 0, 0, 1) 130px,
+        rgba(0, 0, 0, 1) calc(100% - 45px),
+        rgba(0, 0, 0, 0.6) calc(100% - 20px),
+        rgba(0, 0, 0, 0) 100%
+    );
+    -webkit-mask-image: linear-gradient(to right,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 0.02) 15px,
+        rgba(0, 0, 0, 0.08) 32px,
+        rgba(0, 0, 0, 0.22) 50px,
+        rgba(0, 0, 0, 0.45) 70px,
+        rgba(0, 0, 0, 0.72) 90px,
+        rgba(0, 0, 0, 0.92) 110px,
+        rgba(0, 0, 0, 1) 130px,
+        rgba(0, 0, 0, 1) calc(100% - 45px),
+        rgba(0, 0, 0, 0.6) calc(100% - 20px),
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+
+.book-marquee-track {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 24px;
+    width: max-content;
+}
+
+.book-marquee-group {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 24px;
+    flex-shrink: 0;
+    animation: bookMarqueeScroll 40s linear infinite;
+    will-change: transform;
+}
+
+/* Keyframe trôi từ phải sang trái chuẩn xác cho vòng lặp vô tận (độ dịch chuyển = 100% width + 24px gap) */
+@keyframes bookMarqueeScroll {
+    0% {
+        transform: translate3d(0, 0, 0);
+    }
+    100% {
+        transform: translate3d(calc(-100% - 24px), 0, 0);
+    }
+}
+
+/* Mỗi thẻ sách đơn lẻ trong hàng */
+.book-card-item {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 10;
+    transition: z-index 0.2s ease;
+}
+
+.book-card-item:hover {
+    z-index: 60 !important;
+}
+
+/* Khối bọc bobber xử lý chuyển động bồng bềnh tự nhiên theo trục dọc */
+.book-card-bobber {
+    will-change: transform;
+}
+
+.book-card-bob-even {
+    animation: bookBobEven 5.5s ease-in-out infinite;
+}
+
+.book-card-bob-odd {
+    animation: bookBobOdd 6s ease-in-out infinite;
+}
+
+@keyframes bookBobEven {
+    0%, 100% {
+        transform: translateY(0px) rotate(0.6deg);
+    }
+    50% {
+        transform: translateY(-3.5px) rotate(-0.6deg);
+    }
+}
+
+@keyframes bookBobOdd {
+    0%, 100% {
+        transform: translateY(-2.5px) rotate(-0.6deg);
+    }
+    50% {
+        transform: translateY(2px) rotate(0.6deg);
+    }
+}
+
+/* Thẻ link bìa sách và hiệu ứng hover hoàn hảo (phóng to mượt mà 300ms, không đứng yên cứng ngắc) */
+.book-card-anchor {
+    position: relative;
+    transform-origin: center center;
+    transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 300ms ease-out,
+                filter 300ms ease-out;
+    will-change: transform, box-shadow;
+}
+
+.book-card-item:hover .book-card-anchor,
+.book-card-anchor:hover {
+    transform: scale(1.08) translateY(-4px) !important;
+    z-index: 60 !important;
+    box-shadow: 0 25px 45px -10px rgba(0, 0, 0, 0.9), 0 0 30px rgba(245, 158, 11, 0.45) !important;
+    border-color: rgba(251, 191, 36, 0.8) !important;
+    filter: brightness(1.08) contrast(1.05) !important;
+}
+
+/* ==========================================================================
+   Hiệu ứng Lớp Nền Chiều Sâu (Aurora Ambient Breathing)
+   ========================================================================== */
+
+/* Quầng sáng Aurora chuyển động thở nhẹ nhàng phía sau */
+@keyframes heroAuroraPulse1 {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0.55;
+    }
+    50% {
+        transform: translate(-12px, 8px) scale(1.12);
+        opacity: 0.85;
+    }
+}
+
+@keyframes heroAuroraPulse2 {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0.45;
+    }
+    50% {
+        transform: translate(10px, -6px) scale(1.15);
+        opacity: 0.75;
+    }
+}
+
+.hero-aurora-glow-1 {
+    animation: heroAuroraPulse1 9s ease-in-out infinite;
+    will-change: transform, opacity;
+}
+
+.hero-aurora-glow-2 {
+    animation: heroAuroraPulse2 11s ease-in-out infinite;
+    will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .book-marquee-group,
+    .book-card-bob-even,
+    .book-card-bob-odd,
+    .hero-aurora-glow-1,
+    .hero-aurora-glow-2 {
+        animation: none !important;
+    }
+}
+
+/* ==========================================================================
+   Hiệu ứng Dải Sáng Cam Chạy Qua Lại Nút 'Mua Gói VIP' (VIP Button Orange Light Sweep)
+   ========================================================================== */
+
+/* 1. Lớp quầng sáng cam phát quang phía sau nút */
+.vip-glow-aura {
+    position: absolute;
+    inset: -3px;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, #ea580c, #f97316, #fbbf24, #f97316, #ea580c);
+    background-size: 200% 100%;
+    filter: blur(8px);
+    opacity: 0.65;
+    z-index: 0;
+    animation: vipAuraShift 2.8s ease-in-out infinite alternate;
+    pointer-events: none;
+    will-change: transform, opacity;
+}
+
+@keyframes vipAuraShift {
+    0% {
+        background-position: 0% 50%;
+        transform: scale(0.97);
+        opacity: 0.45;
+    }
+    100% {
+        background-position: 100% 50%;
+        transform: scale(1.05);
+        opacity: 0.85;
+    }
+}
+
+/* 2. Nút VIP chính */
+.vip-glow-btn {
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(90deg, #f59e0b, #ea580c, #f59e0b);
+}
+
+/* 3. Lớp nền dải màu cam chạy dịch chuyển */
+.vip-orange-track {
+    background: linear-gradient(
+        90deg,
+        #f59e0b 0%,
+        #ea580c 25%,
+        #fb923c 50%,
+        #ea580c 75%,
+        #f59e0b 100%
+    );
+    background-size: 250% 100%;
+    animation: vipOrangeTrackRun 3s ease-in-out infinite alternate;
+    will-change: background-position;
+}
+
+@keyframes vipOrangeTrackRun {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+/* 4. Dải ánh sáng cam quét qua quét lại (Light Beam Sweep) */
+.vip-light-beam {
+    position: absolute;
+    top: -50%;
+    bottom: -50%;
+    left: 0;
+    width: 70%;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 237, 213, 0.15) 15%,
+        rgba(254, 215, 170, 0.6) 35%,
+        rgba(255, 255, 255, 0.95) 50%,
+        rgba(251, 146, 60, 0.85) 65%,
+        rgba(234, 88, 12, 0.4) 85%,
+        transparent 100%
+    );
+    transform: skewX(-22deg);
+    filter: blur(1.5px);
+    animation: vipLightBeamSweep 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
+    pointer-events: none;
+    will-change: transform;
+}
+
+@keyframes vipLightBeamSweep {
+    0% {
+        transform: translateX(-110%) skewX(-22deg);
+        opacity: 0.35;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(180%) skewX(-22deg);
+        opacity: 0.35;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .vip-glow-aura,
+    .vip-orange-track,
+    .vip-light-beam {
+        animation: none !important;
+    }
+}
+
+/* ==========================================================================
+   Thanh cuộn siêu mỏng & mượt mà cho Chatbot AI Thư viện Gen Z (Loại bỏ Scrollbar xám mặc định của Windows)
+   ========================================================================== */
+.chat-custom-scroll {
+    scrollbar-width: thin !important;
+    scrollbar-color: rgba(245, 158, 11, 0.35) transparent !important;
+}
+
+.chat-custom-scroll::-webkit-scrollbar {
+    width: 6px !important;
+    height: 6px !important;
+}
+
+.chat-custom-scroll::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+.chat-custom-scroll::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.28) !important;
+    border-radius: 9999px !important;
+    transition: background 0.2s ease-in-out !important;
+}
+
+.chat-custom-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(245, 158, 11, 0.65) !important;
+}
+
+
+
